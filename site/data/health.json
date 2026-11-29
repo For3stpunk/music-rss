@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:46:40+00:00",
+ "updated": "2026-11-29T07:41:36+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1328,7 +1328,7 @@
   },
   "CentralSauce": {
    "url": "https://centralsauce.com/feed",
-   "status": "URLError",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "TasteCreators": {
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -2493,8 +2493,8 @@
   },
   "Lo-Fi Music Blog": {
    "url": "https://lofimusicblog.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Indietronica": {
    "url": "https://indietronica.org/feed/",
@@ -2583,8 +2583,8 @@
   },
   "MelodicRock.com": {
    "url": "https://melodicrock.com/rss.xml",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Rock Source": {
    "url": "https://rocksourcemagazine.com/feed/",
@@ -2863,8 +2863,8 @@
   },
   "Said the Gramophone": {
    "url": "https://saidthegramophone.com/atom.xml",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "HipHopCanada": {
    "url": "https://hiphopcanada.com/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 3
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "punk rock and UFOs": {
