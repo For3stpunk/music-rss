@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 13 recent stories across the music media directory.</description>
-<lastBuildDate>Mon, 30 Nov 2026 00:27:54 +0000</lastBuildDate>
+<description>Newsletters from 12 recent stories across the music media directory.</description>
+<lastBuildDate>Mon, 30 Nov 2026 13:58:42 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): Are These the 100 Best Songs of All Time? Really?</title>
 <link>https://www.honest-broker.com/p/are-these-the-100-best-songs-of-all</link>
@@ -113,15 +113,6 @@
 <category>Music newsletter</category>
 <description>Draw a floor plan of ...</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!A3Ti!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12b4166b-b92f-4971-a2be-1195b918257a_1938x1090.png"/>
-</item>
-<item>
-<title>The New Cue: The New Cue #645 November 23: Albums of The Year, voting link, awards party + The Coral</title>
-<link>https://thenewcue.substack.com/p/the-new-cue-645-november-23-albums</link>
-<guid isPermaLink="true">https://thenewcue.substack.com/p/the-new-cue-645-november-23-albums</guid>
-<pubDate>Mon, 23 Nov 2026 10:01:59 +0000</pubDate>
-<category>Music newsletter</category>
-<description>“We’re doing this award-giving despite being opposed to the idea of awards...”</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fShz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb35e00d0-6120-44f1-9b74-f80475c40b40_800x800.png"/>
 </item>
 </channel>
 </rss>
