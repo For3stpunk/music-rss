@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:54:45+00:00",
+ "updated": "2026-12-02T03:01:23+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -138,8 +138,8 @@
   },
   "This Is RnB": {
    "url": "https://thisisrnb.com/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Fake Shore Drive": {
    "url": "http://www.fakeshoredrive.com/feed/",
@@ -1034,7 +1034,7 @@
   "Los Angeles Times – Music": {
    "url": "https://www.latimes.com/entertainment-arts/music.rss",
    "status": "ok",
-   "stories": 17
+   "stories": 16
   },
   "Ear To The Ground Music": {
    "url": "https://www.eartothegroundmusic.co/feed/",
@@ -1378,8 +1378,8 @@
   },
   "Desi Hip Hop": {
    "url": "https://desihiphop.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "no stories",
+   "stories": 0
   },
   "I Still Love H.E.R.": {
    "url": "http://istillloveher.de/feed/",
@@ -1608,8 +1608,8 @@
   },
   "Trap Music": {
    "url": "https://trapmusic.biz/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 429",
+   "stories": 0
   },
   "Techno Airlines": {
    "url": "https://www.technoairlines.com/feed",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -2438,7 +2438,7 @@
   },
   "Classic Rock Music Blog": {
    "url": "https://classicrockmusicblog.com/feed/",
-   "status": "TimeoutError",
+   "status": "HTTPError 525",
    "stories": 0
   },
   "Vintage Rock": {
@@ -3069,7 +3069,7 @@
   "The New York Times – Music": {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
    "status": "ok",
-   "stories": 20
+   "stories": 21
   },
   "New York Post – Music": {
    "url": "https://nypost.com/music/feed/",
@@ -3113,8 +3113,8 @@
   },
   "The Groove Cartel": {
    "url": "https://thegroovecartel.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "The Sound Clique": {
    "url": "https://thesoundclique.com/feed/",
@@ -3993,8 +3993,8 @@
   },
   "DJ Times": {
    "url": "https://www.djtimes.com/feed/",
-   "status": "ok",
-   "stories": 1
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "DJResource": {
    "url": "https://www.djresource.eu/rss-news.php",
@@ -4343,8 +4343,8 @@
   },
   "The Drumdoctor's Blog": {
    "url": "https://thedrumdoctor.net/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Drum Ninja": {
    "url": "https://thedrumninja.com/feed/",
@@ -4653,8 +4653,8 @@
   },
   "Tokki Star": {
    "url": "https://tokkistar.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Kpop Wise": {
    "url": "https://www.kpopwise.com/feeds/posts/default",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 3
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "punk rock and UFOs": {
