@@ -4,8 +4,17 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 1 recent stories across the music media directory.</description>
-<lastBuildDate>Fri, 04 Dec 2026 15:03:43 +0000</lastBuildDate>
+<description>Newsletters from 2 recent stories across the music media directory.</description>
+<lastBuildDate>Fri, 04 Dec 2026 22:36:58 +0000</lastBuildDate>
+<item>
+<title>The Honest Broker (Ted Gioia): The 100 Best Recordings of 2026 (Part 2)</title>
+<link>https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part-4ce</link>
+<guid isPermaLink="true">https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part-4ce</guid>
+<pubDate>Fri, 04 Dec 2026 21:33:02 +0000</pubDate>
+<category>Music newsletter</category>
+<description>Music discovery without boundaries—all genres, all styles, all regions</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!eYs2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb59d92c1-f3ba-4400-84cb-1d07427402a7_1554x1088.png"/>
+</item>
 <item>
 <title>The Honest Broker (Ted Gioia): The 100 Best Recordings of 2026 (Part 1)</title>
 <link>https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part</link>
