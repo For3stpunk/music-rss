@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:39:44+00:00",
+ "updated": "2026-12-04T04:33:18+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1063,8 +1063,8 @@
   },
   "Buzzbands LA": {
    "url": "https://buzzbands.la/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Girl Underground Music": {
    "url": "https://girlundergroundmusic.com/feed/",
@@ -1118,8 +1118,8 @@
   },
   "New Music USA": {
    "url": "https://newmusicusa.org/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Gapplegate Classical-Modern": {
    "url": "https://classicalmodernmusic.blogspot.com/feeds/posts/default?alt=rss",
@@ -1548,8 +1548,8 @@
   },
   "We Rave You": {
    "url": "https://weraveyou.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "TimeoutError",
+   "stories": 0
   },
   "XLR8R": {
    "url": "https://xlr8r.com/feed/",
@@ -1818,8 +1818,8 @@
   },
   "EDM Life": {
    "url": "https://edmlife.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "This Song Slaps": {
    "url": "https://www.thissongslaps.com/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1893,8 +1893,8 @@
   },
   "Transcended Music": {
    "url": "https://www.transcendedmusic.de/feed/",
-   "status": "no stories",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
@@ -2243,8 +2243,8 @@
   },
   "EarRelevant": {
    "url": "http://www.earrelevant.net/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "New York Classical Review": {
    "url": "https://feeds.feedburner.com/TheClassicalReview",
@@ -2569,7 +2569,7 @@
   "antiMusic": {
    "url": "https://feeds.feedburner.com/antiMusicNews",
    "status": "ok",
-   "stories": 17
+   "stories": 13
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
@@ -2773,8 +2773,8 @@
   },
   "Pop, Rinse, Repeat": {
    "url": "http://www.poprinserepeat.com/feeds/posts/default?alt=rss",
-   "status": "no stories",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "9bills": {
    "url": "https://www.9bills.co.uk/british-pop-culture/feed/",
@@ -3069,7 +3069,7 @@
   "The New York Times – Music": {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
    "status": "ok",
-   "stories": 20
+   "stories": 21
   },
   "New York Post – Music": {
    "url": "https://nypost.com/music/feed/",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 404",
+   "status": "HTTPError 521",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -3903,8 +3903,8 @@
   },
   "SongRegistration": {
    "url": "https://songregistration.com/blog/feed/",
-   "status": "ok",
-   "stories": 15
+   "status": "not a feed",
+   "stories": 0
   },
   "Songwriters on Process": {
    "url": "https://www.songwritersonprocess.com/blog?format=RSS",
@@ -3933,7 +3933,7 @@
   },
   "Epic Song Writing": {
    "url": "https://epicsongwriting.com/feed/",
-   "status": "HTTPError 503",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Digital DJ Tips": {
@@ -3943,8 +3943,8 @@
   },
   "In Audio Works": {
    "url": "https://inaudioworks.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "DJ Producers": {
    "url": "https://www.djproducers.it/feed/",
@@ -4058,8 +4058,8 @@
   },
   "Pats Music Blog": {
    "url": "https://www.patsmusic.com.au/blog/feed/",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Acoustic Shoppe Blog": {
    "url": "https://theacousticshoppe.com/a/blog/feed?limit=10",
@@ -4138,8 +4138,8 @@
   },
   "Thomann Blog": {
    "url": "https://www.thomann.de/blog/en/gear/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Mark Glover Music Blog": {
    "url": "https://www.markglovermusic.co.uk/blog-feed.xml",
@@ -4203,8 +4203,8 @@
   },
   "Sarfuddin Flutes Blog": {
    "url": "https://sarfuddinflutes.com/index.php/category/blog/feed/",
-   "status": "HTTPError 404",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Kenny's Music Blog": {
    "url": "https://www.kennysmusic.co.uk/news/rss",
@@ -4903,7 +4903,7 @@
   },
   "Suncoast Blues Society": {
    "url": "https://suncoastblues.org/feed/",
-   "status": "HTTPError 404",
+   "status": "URLError",
    "stories": 0
   },
   "Deep Blues": {
