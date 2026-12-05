@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:36:58+00:00",
+ "updated": "2026-12-05T08:01:05+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -688,8 +688,8 @@
   },
   "A&R Factory": {
    "url": "https://www.anrfactory.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Indie Music Spin": {
    "url": "http://indiemusicspin.com/feed/",
@@ -713,8 +713,8 @@
   },
   "Indie Dock": {
    "url": "https://indiedockmusicblog.co.uk/?feed=rss2",
-   "status": "HTTPError 500",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Indie Obsessive": {
    "url": "http://indieobsessive.blogspot.com/feeds/posts/default?alt=rss",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1893,8 +1893,8 @@
   },
   "Transcended Music": {
    "url": "https://www.transcendedmusic.de/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "no stories",
+   "stories": 0
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
@@ -1923,8 +1923,8 @@
   },
   "Power of Metal": {
    "url": "https://www.powerofmetal.dk/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Last Rites": {
    "url": "https://yourlastrites.com/feed/",
@@ -2088,8 +2088,8 @@
   },
   "Toilet Ov Hell": {
    "url": "https://toiletovhell.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Eclipse Records": {
    "url": "https://www.eclipserecords.com/feed/",
@@ -2253,8 +2253,8 @@
   },
   "La Scena Musicale": {
    "url": "https://myscena.org/classical-music/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 522",
+   "stories": 0
   },
   "On An Overgrown Path": {
    "url": "https://www.overgrownpath.com/feeds/posts/default",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "ok",
-   "stories": 14
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -2913,8 +2913,8 @@
   },
   "See Rock Live": {
    "url": "https://seerocklive.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Ohestee": {
    "url": "https://www.ohestee.com/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 429",
+   "stories": 0
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3263,8 +3263,8 @@
   },
   "DNB Dojo": {
    "url": "https://www.dnbdojo.co.uk/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Mineral": {
    "url": "http://mineral.fi/feed/",
@@ -3308,8 +3308,8 @@
   },
   "This Is Darkness": {
    "url": "http://www.thisisdarkness.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Echo Room": {
    "url": "https://echoroom.co/feed/",
@@ -4183,8 +4183,8 @@
   },
   "Roadie Music Blog": {
    "url": "https://www.roadiemusic.com/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "MusicStreet Blog": {
    "url": "https://www.musicstreet.co.uk/blogs/blog-post.atom",
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "ok",
-   "stories": 3
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -4753,8 +4753,8 @@
   },
   "Latin-Mag": {
    "url": "https://latin-mag.com/ressorts/musik/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Folker.world": {
    "url": "https://folker.world/thema/latin-music/feed/",
@@ -4778,8 +4778,8 @@
   },
   "Your Latin Radio": {
    "url": "https://www.yourlatinradio.com/category/blog/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 7
   },
   "BELatina": {
    "url": "https://belatina.com/category/popscene/music/feed/",
@@ -4903,7 +4903,7 @@
   },
   "Suncoast Blues Society": {
    "url": "https://suncoastblues.org/feed/",
-   "status": "URLError",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Deep Blues": {
