@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:01:05+00:00",
+ "updated": "2026-12-05T18:10:41+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 404",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -903,8 +903,8 @@
   },
   "Americana UK": {
    "url": "https://americana-uk.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Backseat Mafia": {
    "url": "https://www.backseatmafia.com/feed/",
@@ -1693,8 +1693,8 @@
   },
   "EDM Den": {
    "url": "https://edmden.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "EDM World Magazine": {
    "url": "https://edmworldmagazine.com/feed/",
@@ -1938,8 +1938,8 @@
   },
   "Death Metal Underground": {
    "url": "https://www.deathmetal.org/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Metal Odyssey": {
    "url": "https://metalodyssey.net/feed/",
@@ -2088,8 +2088,8 @@
   },
   "Toilet Ov Hell": {
    "url": "https://toiletovhell.com/feed",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Eclipse Records": {
    "url": "https://www.eclipserecords.com/feed/",
@@ -2253,8 +2253,8 @@
   },
   "La Scena Musicale": {
    "url": "https://myscena.org/classical-music/feed/",
-   "status": "HTTPError 522",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "On An Overgrown Path": {
    "url": "https://www.overgrownpath.com/feeds/posts/default",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 14
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -4183,8 +4183,8 @@
   },
   "Roadie Music Blog": {
    "url": "https://www.roadiemusic.com/blog/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "MusicStreet Blog": {
    "url": "https://www.musicstreet.co.uk/blogs/blog-post.atom",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
