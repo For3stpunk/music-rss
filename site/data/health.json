@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:51:09+00:00",
+ "updated": "2026-12-06T18:00:03+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1034,7 +1034,7 @@
   "Los Angeles Times – Music": {
    "url": "https://www.latimes.com/entertainment-arts/music.rss",
    "status": "ok",
-   "stories": 16
+   "stories": 17
   },
   "Ear To The Ground Music": {
    "url": "https://www.eartothegroundmusic.co/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 14
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -2663,8 +2663,8 @@
   },
   "SoulTracks": {
    "url": "https://soultracks.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "DJ Rob Blog": {
    "url": "https://djrobblog.com/archives/category/black-music-commentary/feed",
@@ -3883,8 +3883,8 @@
   },
   "Robin Frederick": {
    "url": "https://robinfrederick.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 4
   },
   "The Song Foundry": {
    "url": "https://thesongfoundry.com/feed/",
@@ -3983,8 +3983,8 @@
   },
   "For The Record": {
    "url": "https://fortherecord.co.in/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 9
   },
   "DJ Blog": {
    "url": "http://www.djblog.org/feed/",
@@ -3993,8 +3993,8 @@
   },
   "DJ Times": {
    "url": "https://www.djtimes.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 1
   },
   "DJResource": {
    "url": "https://www.djresource.eu/rss-news.php",
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4543,8 +4543,8 @@
   },
   "Rap Fiesta": {
    "url": "https://rapfiesta.com/category/blogs/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 4
   },
   "RapStar News": {
    "url": "https://rapstar.news/category/hip-hop/feed/",
@@ -4558,8 +4558,8 @@
   },
   "British Hip Hop": {
    "url": "https://www.britishhiphop.co.uk/features/articles/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "DMY": {
    "url": "https://dmy.co/feed",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "ok",
-   "stories": 6
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -4763,8 +4763,8 @@
   },
   "Pa La Cultura": {
    "url": "https://plcultura.com/category/musichistory/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Music Review World": {
    "url": "https://musicreviewworld.com/music/latin-music/feed/",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "punk rock and UFOs": {
@@ -5468,8 +5468,8 @@
   },
   "Jukebox Music": {
    "url": "https://jukeboxmusic.com.ng/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Wadupnaija": {
    "url": "https://wadupnaija.com/feed/",
@@ -5503,8 +5503,8 @@
   },
   "Texx and the City": {
    "url": "https://texxandthecity.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Music In Africa": {
    "url": "https://musicinafrica.net/feed/",
