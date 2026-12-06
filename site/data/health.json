@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:10:41+00:00",
+ "updated": "2026-12-06T00:15:35+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -268,8 +268,8 @@
   },
   "Louder Than War": {
    "url": "https://louderthanwar.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "US Rocker": {
    "url": "https://californiarocker.com/feed/",
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 429",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -1893,8 +1893,8 @@
   },
   "Transcended Music": {
    "url": "https://www.transcendedmusic.de/feed/",
-   "status": "no stories",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
@@ -1938,8 +1938,8 @@
   },
   "Death Metal Underground": {
    "url": "https://www.deathmetal.org/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Metal Odyssey": {
    "url": "https://metalodyssey.net/feed/",
@@ -1958,8 +1958,8 @@
   },
   "Kronos Mortus": {
    "url": "https://kronosmortusnews.com/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 508",
+   "stories": 0
   },
   "Wonderbox Metal": {
    "url": "https://wonderboxmetal.com/feed/",
@@ -2688,8 +2688,8 @@
   },
   "PopCrush": {
    "url": "https://popcrush.com/category/music-news/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "URLError",
+   "stories": 0
   },
   "The Bias List": {
    "url": "https://thebiaslist.com/feed/",
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 404",
+   "status": "HTTPError 522",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -3943,8 +3943,8 @@
   },
   "In Audio Works": {
    "url": "https://inaudioworks.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "DJ Producers": {
    "url": "https://www.djproducers.it/feed/",
@@ -5523,8 +5523,8 @@
   },
   "Pan African Music": {
    "url": "https://pan-african-music.com/categorie/news/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Likembe": {
    "url": "https://likembe.blogspot.com/feeds/posts/default?alt=rss",
