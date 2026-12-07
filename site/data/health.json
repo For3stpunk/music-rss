@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:00:03+00:00",
+ "updated": "2026-12-07T00:23:41+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -228,7 +228,7 @@
   },
   "Electrobuzz": {
    "url": "https://www.electrobuzz.net/feed/",
-   "status": "HTTPError 410",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Metal Injection": {
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 429",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -2408,8 +2408,8 @@
   },
   "Myglobalmind": {
    "url": "https://myglobalmind.com/feed/",
-   "status": "ok",
-   "stories": 9
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "ClassicRockHistory.com": {
    "url": "https://www.classicrockhistory.com/feed/",
@@ -2783,8 +2783,8 @@
   },
   "Electro Wow": {
    "url": "https://www.electrowow.net/category/pop/feed",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Diffuser": {
    "url": "https://diffuser.fm/feed/",
@@ -2923,8 +2923,8 @@
   },
   "The Permanent Rain Press": {
    "url": "https://thepermanentrainpress.com/rss",
-   "status": "ok",
-   "stories": 20
+   "status": "HTTPError 429",
+   "stories": 0
   },
   "Some Party": {
    "url": "https://www.someparty.ca/feed",
@@ -2958,8 +2958,8 @@
   },
   "Roots Music Canada": {
    "url": "https://www.rootsmusic.ca/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Dominionated": {
    "url": "https://dominionated.ca/feed/",
@@ -3043,8 +3043,8 @@
   },
   "NashvilleGab": {
    "url": "https://nashvillegab.com/feed/",
-   "status": "ok",
-   "stories": 9
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "FreeCCM": {
    "url": "https://freeccm.com/feed/",
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 404",
+   "status": "TimeoutError",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -3793,8 +3793,8 @@
   },
   "Euterpe Synthesizer Laboratories": {
    "url": "https://euterpesynth.com/feed/",
-   "status": "ok",
-   "stories": 9
+   "status": "URLError",
+   "stories": 0
   },
   "Retro Synth Ads": {
    "url": "http://feeds.feedburner.com/RetroSynthAds",
@@ -3923,8 +3923,8 @@
   },
   "Global Songwriters Connection": {
    "url": "https://globalsongwriters.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "SummerSongs": {
    "url": "https://summersongs.com/feed/",
@@ -3943,8 +3943,8 @@
   },
   "In Audio Works": {
    "url": "https://inaudioworks.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "DJ Producers": {
    "url": "https://www.djproducers.it/feed/",
@@ -4238,8 +4238,8 @@
   },
   "KGU Music Blog": {
    "url": "https://kgumusic.com/blogs/news.atom",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Music Makers Colorado Blog": {
    "url": "https://musicmakerscolorado.com/feed/",
@@ -4668,8 +4668,8 @@
   },
   "K-Culture with Jae-Ha Kim": {
    "url": "https://jaehakim.substack.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Netizen Buzz": {
    "url": "https://feeds.feedburner.com/NetizenBuzz",
@@ -5543,8 +5543,8 @@
   },
   "Afrobeats Intelligence": {
    "url": "https://afrobeatsintelligence.substack.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Afromixx": {
    "url": "https://afromixx.com/feed/",
@@ -5648,18 +5648,18 @@
   },
   "First Floor (Shawn Reynaldo)": {
    "url": "https://firstfloor.substack.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "I Think We're Alone Now (Tegan and Sara)": {
    "url": "https://teganandsara.substack.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "The New Cue": {
    "url": "https://thenewcue.substack.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "A History of Rock Music in 500 Songs": {
    "url": "https://500songs.com/feed/podcast/",
