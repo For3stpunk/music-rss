@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 16 recent stories across the music media directory.</description>
-<lastBuildDate>Mon, 07 Dec 2026 00:23:42 +0000</lastBuildDate>
+<description>Newsletters from 14 recent stories across the music media directory.</description>
+<lastBuildDate>Mon, 07 Dec 2026 13:49:19 +0000</lastBuildDate>
 <item>
 <title>I Think We&#x27;re Alone Now (Tegan and Sara): Yaga anyone?</title>
 <link>https://teganandsara.substack.com/p/yaga-anyone</link>
@@ -131,24 +131,6 @@
 <category>Music newsletter</category>
 <description>The bestselling author of Legend and Red City joins me to talk dreams, sleep, and the creative process.</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!I3cM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16c5354a-ea54-4a36-972b-6924da59cbde_432x648.avif"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Eszaid – Confusion is…</title>
-<link>https://firstfloor.substack.com/p/eszaid-confusion-is</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/eszaid-confusion-is</guid>
-<pubDate>Mon, 30 Nov 2026 18:38:15 +0000</pubDate>
-<category>Music newsletter</category>
-<description>world of knots</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!n-Se!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e5dda2c-67a7-4fe4-9e4e-a87e28df225a_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Liz Harris – Music for Two Films About Water</title>
-<link>https://firstfloor.substack.com/p/liz-harris-music-for-two-films-about</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/liz-harris-music-for-two-films-about</guid>
-<pubDate>Mon, 30 Nov 2026 18:18:11 +0000</pubDate>
-<category>Music newsletter</category>
-<description>kranky</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!maHN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe811de20-673b-4af6-bf83-d969baa12089_1456x1048.jpeg"/>
 </item>
 </channel>
 </rss>
