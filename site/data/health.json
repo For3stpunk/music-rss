@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:49:19+00:00",
+ "updated": "2026-12-08T04:30:06+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -268,8 +268,8 @@
   },
   "Louder Than War": {
    "url": "https://louderthanwar.com/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "US Rocker": {
    "url": "https://californiarocker.com/feed/",
@@ -1608,8 +1608,8 @@
   },
   "Trap Music": {
    "url": "https://trapmusic.biz/feed/",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Techno Airlines": {
    "url": "https://www.technoairlines.com/feed",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "HTTPError 429",
+   "status": "not a feed",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -2768,8 +2768,8 @@
   },
   "Idolator": {
    "url": "https://www.idolator.com/feed",
-   "status": "ok",
-   "stories": 20
+   "status": "HTTPError 404",
+   "stories": 0
   },
   "Pop, Rinse, Repeat": {
    "url": "http://www.poprinserepeat.com/feeds/posts/default?alt=rss",
@@ -2903,8 +2903,8 @@
   },
   "The GATE": {
    "url": "https://www.thegate.ca/music/feed/",
-   "status": "HTTPError 522",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Front Porch Music": {
    "url": "https://frontporchmusic.ca/feed/",
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "ok",
-   "stories": 6
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -4803,8 +4803,8 @@
   },
   "Bman's Blues Report": {
    "url": "https://www.bmansbluesreport.com/feeds/posts/default?alt=rss",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "PhillyCheeze's Rock & Blues": {
    "url": "https://phillycheezeblues.blogspot.com/feeds/posts/default",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "punk rock and UFOs": {
