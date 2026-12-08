@@ -4,8 +4,35 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 14 recent stories across the music media directory.</description>
-<lastBuildDate>Tue, 08 Dec 2026 04:30:06 +0000</lastBuildDate>
+<description>Newsletters from 15 recent stories across the music media directory.</description>
+<lastBuildDate>Tue, 08 Dec 2026 18:46:14 +0000</lastBuildDate>
+<item>
+<title>I Think We&#x27;re Alone Now (Tegan and Sara): CHRISTMESS COMMENTARY!</title>
+<link>https://teganandsara.substack.com/p/christmess-commentary</link>
+<guid isPermaLink="true">https://teganandsara.substack.com/p/christmess-commentary</guid>
+<pubDate>Tue, 08 Dec 2026 14:02:46 +0000</pubDate>
+<category>Music newsletter</category>
+<description>Dig into our two new videos with me!</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!AExu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ba2c9e8-ed29-43f5-90de-490b5ec92575_866x908.jpeg"/>
+</item>
+<item>
+<title>First Floor (Shawn Reynaldo): Pioneer Works Is Probably Waiting for You to Get Bored</title>
+<link>https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting</link>
+<guid isPermaLink="true">https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting</guid>
+<pubDate>Tue, 08 Dec 2026 12:16:09 +0000</pubDate>
+<category>Music newsletter</category>
+<description>Facing a tidal wave of criticism after doing business with Palantir, the Brooklyn-based cultural center is following the same crisis playbook as other embattled arts organizations.</description>
+<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/f4aa4a5d-b7d2-42c5-82ef-b24c52af65c4_3000x2000.jpeg"/>
+</item>
+<item>
+<title>The New Cue: The New Cue #649 December 7: Jonny Greenwood &amp; Dudu Tassa</title>
+<link>https://thenewcue.substack.com/p/the-new-cue-649-december-7-jonny</link>
+<guid isPermaLink="true">https://thenewcue.substack.com/p/the-new-cue-649-december-7-jonny</guid>
+<pubDate>Mon, 07 Dec 2026 10:01:16 +0000</pubDate>
+<category>Music newsletter</category>
+<description>“The secret is to keep running forward and not look over your shoulder”</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!pIr6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc60c2b6-7b4f-4fe0-8016-2e27680e6712_2700x2160.jpeg"/>
+</item>
 <item>
 <title>I Think We&#x27;re Alone Now (Tegan and Sara): Yaga anyone?</title>
 <link>https://teganandsara.substack.com/p/yaga-anyone</link>
@@ -113,24 +140,6 @@
 <category>Music newsletter</category>
 <description>Ilian Tape</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!B8PO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbc667d8-5442-4e5a-8f0d-5d3a8b45eeec_1456x1048.jpeg"/>
-</item>
-<item>
-<title>The Honest Broker (Ted Gioia): The 100 Best Recordings of 2026 (Part 1)</title>
-<link>https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part</link>
-<guid isPermaLink="true">https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part</guid>
-<pubDate>Tue, 01 Dec 2026 16:57:13 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Music discovery without boundaries—all genres, all styles, all regions</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!rsJZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3a78851-d75e-49c1-881f-a860b25405f6_1554x1088.png"/>
-</item>
-<item>
-<title>I Think We&#x27;re Alone Now (Tegan and Sara): Dream Dump with Marie Lu!</title>
-<link>https://teganandsara.substack.com/p/dream-dump-with-marie-lu</link>
-<guid isPermaLink="true">https://teganandsara.substack.com/p/dream-dump-with-marie-lu</guid>
-<pubDate>Tue, 01 Dec 2026 14:04:30 +0000</pubDate>
-<category>Music newsletter</category>
-<description>The bestselling author of Legend and Red City joins me to talk dreams, sleep, and the creative process.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!I3cM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16c5354a-ea54-4a36-972b-6924da59cbde_432x648.avif"/>
 </item>
 </channel>
 </rss>

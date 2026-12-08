@@ -4,8 +4,42 @@
 <title>B-Side Music RSS: Podcasts</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/podcasts.xml" rel="self" type="application/rss+xml"/>
-<description>Podcasts from 8 recent stories across the music media directory.</description>
-<lastBuildDate>Tue, 08 Dec 2026 04:30:06 +0000</lastBuildDate>
+<description>Podcasts from 12 recent stories across the music media directory.</description>
+<lastBuildDate>Tue, 08 Dec 2026 18:46:14 +0000</lastBuildDate>
+<item>
+<title>And The Writer Is... with Ross Golan: And The Update Is…Ella&#x27;s 30 Weeks on Top &amp; 29 Million Songs are on the Chopping Block</title>
+<link>https://shows.acast.com/andthewriteris/episodes/and-the-update-isellas-30-weeks-on-top-29-million-songs-are</link>
+<guid isPermaLink="true">https://shows.acast.com/andthewriteris/episodes/and-the-update-isellas-30-weeks-on-top-29-million-songs-are</guid>
+<pubDate>Tue, 08 Dec 2026 18:22:57 +0000</pubDate>
+<category>Music podcast</category>
+<description>And The Update Is…a weekly beat on the industry . Hosted on Acast. See acast.com/privacy for more information.</description>
+</item>
+<item>
+<title>And The Writer Is... with Ross Golan: Ep. 275: How Masego Became an Industry Tastemaker by Sounding Like No One Else</title>
+<link>https://shows.acast.com/andthewriteris/episodes/how-masego-built-a-sound-that-didnt-exist-yet-the-world-want</link>
+<guid isPermaLink="true">https://shows.acast.com/andthewriteris/episodes/how-masego-built-a-sound-that-didnt-exist-yet-the-world-want</guid>
+<pubDate>Tue, 08 Dec 2026 17:37:02 +0000</pubDate>
+<category>Music podcast</category>
+<description>Today’s guest is a GRAMMY-nominated singer, songwriter, producer, and multi-instrumentalist who gave his sound its own name: TrapHouseJazz. Before a jam with FKJ became “Tadow” and racked up over 1.2 billion plays across Spotify and YouTube, he worked seven jobs so his music didn</description>
+</item>
+<item>
+<title>World Cafe Words and Music: Johanna Samuels collaborates with her younger self on &#x27;Sorry, Kid&#x27;</title>
+<link>https://www.npr.org/2026/12/08/nx-s1-6061839/johanna-samuels-album-sorry-kid</link>
+<guid isPermaLink="true">https://www.npr.org/2026/12/08/nx-s1-6061839/johanna-samuels-album-sorry-kid</guid>
+<pubDate>Tue, 08 Dec 2026 13:30:00 +0000</pubDate>
+<category>Music podcast</category>
+<description>The Los Angeles singer-songwriter revisits songs she first wrote nearly 20 years ago. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy Policy</description>
+<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3600x2025+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F33%2Fd7a0cf6c426a9e39e24f4026e3de%2F4bf995aa-f19d-469e-b99a-b439d9a4fc3f.jpg"/>
+</item>
+<item>
+<title>All Songs Considered (NPR): The best songs of 2026</title>
+<link>https://www.npr.org/2026/12/08/nx-s1-6068160/the-best-songs-of-2026</link>
+<guid isPermaLink="true">https://www.npr.org/2026/12/08/nx-s1-6068160/the-best-songs-of-2026</guid>
+<pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+<category>Music podcast</category>
+<description>We count down the top 10 songs of the year, selected and ranked by the NPR Music team. View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the year . Tell us what you think with a review on Apple or Spotify wherever you listen to</description>
+<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F2c%2Fbbc02d5e443f81e815076f306fa5%2F261202-best-songs-1920x1080-high-quality.jpg"/>
+</item>
 <item>
 <title>All Songs Considered (NPR): The best albums of 2026</title>
 <link>https://www.npr.org/2026/12/07/nx-s1-6067885/the-best-albums-of-2026</link>
