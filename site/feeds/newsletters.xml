@@ -4,8 +4,17 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 15 recent stories across the music media directory.</description>
-<lastBuildDate>Wed, 09 Dec 2026 05:56:53 +0000</lastBuildDate>
+<description>Newsletters from 7 recent stories across the music media directory.</description>
+<lastBuildDate>Wed, 09 Dec 2026 21:22:02 +0000</lastBuildDate>
+<item>
+<title>The Honest Broker (Ted Gioia): The Algorithm Problem Is Much Worse Than You Think</title>
+<link>https://www.honest-broker.com/p/the-algorithm-problem-is-much-worse</link>
+<guid isPermaLink="true">https://www.honest-broker.com/p/the-algorithm-problem-is-much-worse</guid>
+<pubDate>Wed, 09 Dec 2026 19:45:19 +0000</pubDate>
+<category>Music newsletter</category>
+<description>Something happened ten years ago, and we are still paying the price</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!RyU-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa14ccaff-8374-4f9a-8c27-44306073b523_3840x2810.jpeg"/>
+</item>
 <item>
 <title>I Think We&#x27;re Alone Now (Tegan and Sara): CHRISTMESS COMMENTARY!</title>
 <link>https://teganandsara.substack.com/p/christmess-commentary</link>
@@ -59,87 +68,6 @@
 <category>Music newsletter</category>
 <description>Our sell will only get harder...</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fShz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb35e00d0-6120-44f1-9b74-f80475c40b40_800x800.png"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): First Floor #339 – Thinking About Other Things</title>
-<link>https://firstfloor.substack.com/p/first-floor-339-thinking-about-other</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/first-floor-339-thinking-about-other</guid>
-<pubDate>Thu, 03 Dec 2026 11:30:49 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Some quick thoughts about what happens to electronic music in the face of fascist resurgence, plus a round-up of the latest news and a fresh batch of recommended new releases.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/32f2d946-4cd0-4579-8653-4366a91d4486_1456x1048.png"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Psalm Star Electric – Zero Sand</title>
-<link>https://firstfloor.substack.com/p/psalm-star-electric-zero-sand</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/psalm-star-electric-zero-sand</guid>
-<pubDate>Wed, 02 Dec 2026 23:17:18 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Kino Disk</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!WRCV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6229f7a0-22fa-4686-9775-8a6402ec105a_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Alloy Sea – Silt 1</title>
-<link>https://firstfloor.substack.com/p/alloy-sea-silt-1</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/alloy-sea-silt-1</guid>
-<pubDate>Wed, 02 Dec 2026 22:21:24 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Syn Syn</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!vFK4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd4bee62-33b5-4b75-abe6-82e9e7b825cf_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): 18 Figures – Rez Bina</title>
-<link>https://firstfloor.substack.com/p/18-figures-rez-bina</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/18-figures-rez-bina</guid>
-<pubDate>Wed, 02 Dec 2026 21:40:58 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Southern Lights</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!zCSD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a395e11-a5bc-43bb-b3b9-8498fbad7915_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Kinn – Thumbsucker</title>
-<link>https://firstfloor.substack.com/p/kinn-thumbsucker</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/kinn-thumbsucker</guid>
-<pubDate>Wed, 02 Dec 2026 19:43:51 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Downwards</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!ULnV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7fbba7-3fb4-49b8-96ce-28022868cedc_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Regent – North Prism</title>
-<link>https://firstfloor.substack.com/p/regent-north-prism</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/regent-north-prism</guid>
-<pubDate>Wed, 02 Dec 2026 18:42:59 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Monnom Black</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!MW7Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1404c788-f636-48c4-a646-5f6804cb0c98_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Alejandro da Rocha – S/T</title>
-<link>https://firstfloor.substack.com/p/alejandro-da-rocha-st</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/alejandro-da-rocha-st</guid>
-<pubDate>Wed, 02 Dec 2026 17:59:27 +0000</pubDate>
-<category>Music newsletter</category>
-<description>No Skyline</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!pvIY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9738675d-4fa3-4121-933c-55e79fc293d2_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Observer – Drums &amp; Chords</title>
-<link>https://firstfloor.substack.com/p/observer-drums-and-chords</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/observer-drums-and-chords</guid>
-<pubDate>Wed, 02 Dec 2026 16:52:21 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Self-released</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!sq2S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4510a148-e3d8-43a0-b197-be4ef2644eae_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Skee Mask – Peacemanagement</title>
-<link>https://firstfloor.substack.com/p/skee-mask-peacemanagement</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/skee-mask-peacemanagement</guid>
-<pubDate>Wed, 02 Dec 2026 16:33:17 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Ilian Tape</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!B8PO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbc667d8-5442-4e5a-8f0d-5d3a8b45eeec_1456x1048.jpeg"/>
 </item>
 </channel>
 </rss>

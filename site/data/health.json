@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:56:53+00:00",
+ "updated": "2026-12-09T21:22:01+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -518,8 +518,8 @@
   },
   "Music-News.com": {
    "url": "https://www.music-news.com/rss/c5RAS2tkYoRTvbRq/UK/news",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 504",
+   "stories": 0
   },
   "Ultimate Classic Rock": {
    "url": "https://ultimateclassicrock.com/feed/",
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 429",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -1048,8 +1048,8 @@
   },
   "Alt Citizen": {
    "url": "http://altcitizen.com/feed/",
-   "status": "HTTPError 404",
-   "stories": 0
+   "status": "ok",
+   "stories": 12
   },
   "Powerpopaholic": {
    "url": "https://feeds.feedburner.com/Powerpopaholic",
@@ -1108,7 +1108,7 @@
   },
   "Raptology": {
    "url": "https://raptology.com/feed/",
-   "status": "HTTPError 400",
+   "status": "not a feed",
    "stories": 0
   },
   "VIBE": {
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "HTTPError 429",
+   "status": "not a feed",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -2569,7 +2569,7 @@
   "antiMusic": {
    "url": "https://feeds.feedburner.com/antiMusicNews",
    "status": "ok",
-   "stories": 21
+   "stories": 25
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
@@ -2583,8 +2583,8 @@
   },
   "MelodicRock.com": {
    "url": "https://melodicrock.com/rss.xml",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Rock Source": {
    "url": "https://rocksourcemagazine.com/feed/",
@@ -2958,8 +2958,8 @@
   },
   "Roots Music Canada": {
    "url": "https://www.rootsmusic.ca/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Dominionated": {
    "url": "https://dominionated.ca/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3069,7 +3069,7 @@
   "The New York Times – Music": {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
    "status": "ok",
-   "stories": 20
+   "stories": 21
   },
   "New York Post – Music": {
    "url": "https://nypost.com/music/feed/",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4328,8 +4328,8 @@
   },
   "Just Drums": {
    "url": "https://www.justdrums.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 401",
+   "stories": 0
   },
   "That Drum Blog": {
    "url": "http://thatdrumblog.blogspot.com/feeds/posts/default?alt=rss",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -5043,8 +5043,8 @@
   },
   "Folklounge": {
    "url": "https://www.folklounge.org/feed/",
-   "status": "HTTPError 406",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Music You Need To Hear": {
    "url": "https://musicyouneedtohear.com/tag/folk/feed/",
@@ -5718,263 +5718,263 @@
   },
   "Lana Del Rey": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqk3CdGN_j8IR9z4uBbVPSg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "MattyBRaps": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmdY1pHB-KbFYxOyhwjVeQw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "gootmusic": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLRpI5yd10aJxSel3e6MlNw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Epic Music World": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9ImTi0cbFHs7PQ4l2jGO1g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Sam Tsui": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWrtsravWX0ANhHiJXNlyXw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Andrew Huang": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdcemy56JtVTrsFIOoqvV8g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "OCB Relax Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb1ANUIW7arUUDI-Mwz65rw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Soothing Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiO6qxlIPJnDWfAg3Cdf7iA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "SadTrapMusic": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvUgdUYpn22E12OPvMLhhJw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Learning the Harp": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChYrI0MiamWWVmgqQz5wyvw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Smart Music Business": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4FnVCyS0YyiqcyMjz4_Oew",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Boyce Avenue": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgc00bfF_PvO_2AvqJZHXFg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Lindsey Stirling": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyC_4jvPzLiSkJkLIkA7B8g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Tori Kelly": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNLYWcjPSuSrKDOmySRPWWg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Madilyn Bailey": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZH4EVUqljV-zkZEd0Ot7EQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Megan Nicole": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChWmYNTHQpLmJdkScwNrgcA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Kina Grannis": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMJOksbUeFSWjzw4AFI3tig",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "RYYZN": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOFoLUyWX1yHmiYGQuCMhuA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Conor Maynard": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpmD3iT-8TQzRuygIiS9bAw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "James Bay": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCenAJLKHnIU9UKDp1FV9tTA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Zee Music Company": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFFbwnve3yF62-tVXkTyHqg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Sony Music India": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC56gTxNs4f9xZ7Pa2i5xNzg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Saregama Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_A7K2dXFsTMAciGmnNxy-Q",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "7clouds": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNqFDjYTexJDET3rPDrmJKg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Ultra Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4rasfm9J-X4jNl9SvXp8xA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "WorldStarHipHop (2)": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-yXuc1__OzjwpsJPlxYUCQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Trap Nation": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa10nxShhzNrCE1o2ZOPztg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "NoCopyrightSounds": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_aEa8K-EOJ3D6gOs7HcyNg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Eros Now Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCX52tYZiEh_mHoFja3Veciw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Cat Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCTR5nIFvWBW9MeGEGPNG4g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "ABS-CBN Star Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIWZ1_W5BqsvW9fm1cYFPpQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Cafe Music BGM channel": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhjE7wbdYAae1G25m0tHAA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "COLORS": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2Qw1dzXDBAZPwS7zm37g8g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Armada Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGZXYc32ri4D0gSLPf2pZXQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "VEVO": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2pmfLm7iq6Ov1UwYrWYkZA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The Piano Guys": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmKurapML4BF9Bjtj4RbvXw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "YellowBrickCinema": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwobzUc3z-0PrFpoRxNszXQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "HalidonMusic": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "YRF Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjeD2I8jwXg2l_nvXb_6Hzw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "UKF Drum & Bass": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr8oc-LOaApCXWLjL7vdsgw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Audio Library": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCht8qITGkBvXKsR1Byln-wA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Link Up TV": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCz7h6Eshwht37ryP7up2NmQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "House Nation": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCj_Y-xJ2DRDGP4ilfzplCOQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Nightblue Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe55Gy-hFDvLZp8C8BZhBnw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "NewRetroWave": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD-4g5w1h8xQpLaNS_ghU4g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "IndieAir": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVoraDictyd89xgZt-J2Frw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Sound Of Soul": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh2gZBX_qZ5qjkPY8x3bSSA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Soundeo": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCINHOGLmaYvqEfC5dvu7jCw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The Speak Easy Lounge": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCX6Y5_-uy80oFgH6pkfS-dw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "theneedledrop": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCt7fwAhXDy3oNFTAzF2o8Pw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Todd in the Shadows": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaTSjmqzOO-P8HmtVW3t7sA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Hip-Hop Universe": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKOlU7SLdtqmOx1w0nyAPtw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Brad Taste in Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChwbfG8UvnLOJ_WgRiAaPBA",
@@ -5983,153 +5983,153 @@
   },
   "Dead End Hip Hop (2)": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwNzLpk33dblyY2Gg-SyPxw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Lie Likes Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgIlmfJhLLBwTYvL4r-2hhg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Classic Album Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCM7dgfjfRRzYvATF6FwXmPg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Spectrum Pulse": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvqQeWFnzetSkyD1AAL9W1g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Now Spinning": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnZSsMr4k8ZVlrJ8MUYR4GA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Playaz Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1L1Y0wpWSq3ijAc3T3Nl4Q",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Notes Reviews": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNgm7w8JJQZ_UAuaEiLMClw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Richhouse Reviews": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ6ylMwsxjnmwSwjcywrGEg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Asian Music Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvhqysq4eiMZSlsQlZPjkaQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Kiande's Music Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPXd9w8zLyNaqMMUggrqE_Q",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Dar's Music Reviews": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKsXRguGe-VdRk-NhriOwOQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 2
   },
   "TriFate": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCj8CPLHQMgkS9AUa5ACXoHg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Dopeindi": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjZ2L3td6DoM-l8ISJbOCFA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "ROK Music Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfc8AqvX3u01_Y0Ot4r41zQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Velocities In Music": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcEuZXBFAMtzak6lNZOwrTA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Retro Music Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x2Bgy7n87datEu6-3WmdQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Halfway Music Review": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpeeTYjtCjrLaFlJhKBeXMA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Ed Sheeran": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0C-w0YjGpqDXGB8IHb662A",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Coldplay": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDPM_n1atn2ijUwHd0NNRQw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Calvin Harris": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIjYyZxkFucP_W-tmXg_9Ow",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Queen Official": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiMhD4jzUqG-IgPzUmmytRQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Sam Smith": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvpDeGlR5wLP9Z3Tb6K0Xfg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Harry Styles (YouTube)": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZFWPqqPkFlNwIxcpsLOwew",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Ellie Goulding": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCt-am4x4ZyeohfgM85qFgdQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The Beatles": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc4K7bAqpdBP8jh1j9XZAww",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Arctic Monkeys": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-KTRBl9_6AX10-Y7IKwKdw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "GRM Daily": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqTwKvjbTENZDGbz2si47ag",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "BBC Radio 1": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-FQUIVQ-bZiefzBiQAa8Fw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Elton John": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcd0tBtip8YzdTCUw3OVv_Q",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Oasis": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUDVBtnOQi4c7E8jebpjc9Q",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The Rolling Stones": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_Z6rBg3WW3NL4-QimhC2A",
@@ -6143,33 +6143,33 @@
   },
   "Pink Floyd": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY2qt3dw2TQJxvBrDiYGHdQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Florence + The Machine": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5MujsH-hrVWHBBfSSmv18A",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Mixtape Madness": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMlHf6251NKQM-qkS2pgYQg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Eric Clapton": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtCOFqqGGGunX71nfZgPQOQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Paul McCartney": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvGnJy9RnXX0kGSnDPKCZzQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Jorja Smith": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHA6dVPvxRdLQ5Uu-uX3MLw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Aitch": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCi1z2e3LwosX3kvAbWdBB2A",
@@ -6178,73 +6178,73 @@
   },
   "Jessie Ware": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCisgqJFEjW68P8GdxZNP5aA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The Who": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUtwj-3S97bj3lYDVxDKtlQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Beardyman": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-_zxXP5Qo4D4eoWe4gFC_w",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Adele": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsRM0YB_dabtEPGPTKo-gcw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Anne-Marie": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBL7ZxVX4GvW4CFiES_-0YA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Led Zeppelin": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaKZA66vM_TUpetUNohmR0A",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Rag'n'Bone Man": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuRwdG_2dvII6VaJPppXqAw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The 1975": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_LfW1R3B0of9qOw1uI-QNQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "George Ezra": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMRHmbI7BHZX-Efo6bS3WFw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Mabel": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_VqyRUCOaWqY6MD3jfa8w",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "M.I.A.": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCG4ei7sWX6m2itTEhbWQmuA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Paolo Nutini": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdwL3W6yGAvcmXswvFnzRXw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "CHVRCHES": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXCfOEJFMa40s-57zxw9MYw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Hydration Records": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbS2g0np03xK1R14dEQVWWw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   }
  }
 }
