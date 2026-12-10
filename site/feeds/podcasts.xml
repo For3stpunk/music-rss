@@ -4,8 +4,26 @@
 <title>B-Side Music RSS: Podcasts</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/podcasts.xml" rel="self" type="application/rss+xml"/>
-<description>Podcasts from 10 recent stories across the music media directory.</description>
-<lastBuildDate>Wed, 09 Dec 2026 21:22:02 +0000</lastBuildDate>
+<description>Podcasts from 11 recent stories across the music media directory.</description>
+<lastBuildDate>Thu, 10 Dec 2026 14:36:35 +0000</lastBuildDate>
+<item>
+<title>All Songs Considered (NPR): The Late Set: The best jazz albums of 2026</title>
+<link>https://www.npr.org/2026/12/10/nx-s1-6071570/the-late-set-the-best-jazz-albums-of-2026</link>
+<guid isPermaLink="true">https://www.npr.org/2026/12/10/nx-s1-6071570/the-late-set-the-best-jazz-albums-of-2026</guid>
+<pubDate>Thu, 10 Dec 2026 13:44:25 +0000</pubDate>
+<category>Music podcast</category>
+<description>In this episode of the NPR Music podcast, we dig into the best jazz albums of 2026, courtesy of NPR Member station WRTI in Philadelphia. You&#x27;re about to listen to the latest episode of The Late Set, a biweekly jazz conversation podcast hosted by frequent NPR jazz critic Nate Chin</description>
+<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3378x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F9e%2F23b8c6e341a5a07f620cc1559be9%2Fdecbe101-0f4c-4b74-bc98-20f9c3afa89f.jpg"/>
+</item>
+<item>
+<title>World Cafe Words and Music: Helado Negro and Reyna Tropical team up on &#x27;Helado Tropical&#x27;</title>
+<link>https://www.npr.org/2026/12/10/nx-s1-6061841/watch-helado-negro-and-reyna-tropical-shine-as-helado-tropical</link>
+<guid isPermaLink="true">https://www.npr.org/2026/12/10/nx-s1-6061841/watch-helado-negro-and-reyna-tropical-shine-as-helado-tropical</guid>
+<pubDate>Thu, 10 Dec 2026 13:30:00 +0000</pubDate>
+<category>Music podcast</category>
+<description>Fabi Reyna of Reyna Tropical says meeting Roberto Lange of Helado Negro felt like picking up a conversation they’d already been having, just in a language made of sound. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manag</description>
+<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3600x2025+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F81%2Fed%2F7e3b78e54d759ff318681a9c161b%2F2de721e2-d82d-4a7c-9b9b-e466cd832221.jpg"/>
+</item>
 <item>
 <title>World Cafe Words and Music: Tune in to a mini-concert with Grace Cummings</title>
 <link>https://www.npr.org/2026/12/09/nx-s1-6061840/grace-cummings-album-bloodhorse</link>
@@ -84,14 +102,6 @@
 <category>Music podcast</category>
 <description>Slayyyter. Yeule. SOAK. Host Stephen Thompson breaks down the best albums out Friday, Dec. 4 with DJs from around the NPR Music network: Nastia Voynovskaya from KQED in San Francisco, Tshego Letsoalo from KALW (also in San Francisco!) and Nate Chinen from WRTI in Philadelphia. Pl</description>
 <media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2F89%2F3365408d4bafacdc0a028442847e%2Fe57d9ae1-4dda-48ff-a1ca-86008b0c72ac.jpeg"/>
-</item>
-<item>
-<title>Sticky Notes: The Classical Music Podcast: Beethoven Symphony No. 2 (Remastered)</title>
-<link>https://stickynotespodcast.libsyn.com/beethoven-symphony-no-2-remastered</link>
-<guid isPermaLink="true">https://stickynotespodcast.libsyn.com/beethoven-symphony-no-2-remastered</guid>
-<pubDate>Thu, 03 Dec 2026 14:02:00 +0000</pubDate>
-<category>Music podcast</category>
-<description>Hello and Welcome to Sticky Notes, the classical music podcast. For the next couple of months, while I&#x27;m on hiatus due to the birth of my second child, we&#x27;re going to be covering Beethoven&#x27;s 9 symphonies in advance of 2027, the 250th anniversary of his death. For long-time listen</description>
 </item>
 </channel>
 </rss>
