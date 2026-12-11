@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 7 recent stories across the music media directory.</description>
-<lastBuildDate>Thu, 10 Dec 2026 14:36:35 +0000</lastBuildDate>
+<description>Newsletters from 6 recent stories across the music media directory.</description>
+<lastBuildDate>Fri, 11 Dec 2026 07:41:50 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): The Algorithm Problem Is Much Worse Than You Think</title>
 <link>https://www.honest-broker.com/p/the-algorithm-problem-is-much-worse</link>
@@ -59,15 +59,6 @@
 <category>Music newsletter</category>
 <description>Music discovery without boundaries—all genres, all styles, all regions</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!eYs2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb59d92c1-f3ba-4400-84cb-1d07427402a7_1554x1088.png"/>
-</item>
-<item>
-<title>The New Cue: The New Cue #648 December 4: Burial, Hurray For The Riff Raff, Jadu Heart, Hex Girlfriend, Everything Everything, Big Warm Bed, This is The Kit</title>
-<link>https://thenewcue.substack.com/p/the-new-cue-648-december-4-burial</link>
-<guid isPermaLink="true">https://thenewcue.substack.com/p/the-new-cue-648-december-4-burial</guid>
-<pubDate>Fri, 04 Dec 2026 10:02:18 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Our sell will only get harder...</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fShz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb35e00d0-6120-44f1-9b74-f80475c40b40_800x800.png"/>
 </item>
 </channel>
 </rss>
