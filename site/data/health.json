@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:07:16+00:00",
+ "updated": "2026-12-14T19:38:52+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1034,7 +1034,7 @@
   "Los Angeles Times – Music": {
    "url": "https://www.latimes.com/entertainment-arts/music.rss",
    "status": "ok",
-   "stories": 14
+   "stories": 16
   },
   "Ear To The Ground Music": {
    "url": "https://www.eartothegroundmusic.co/feed/",
@@ -1323,7 +1323,7 @@
   },
   "Trillmatic": {
    "url": "https://www.trillmatic.com/feed/",
-   "status": "no stories",
+   "status": "URLError",
    "stories": 0
   },
   "CentralSauce": {
@@ -1533,7 +1533,7 @@
   },
   "Rhyme Hip Hop": {
    "url": "https://rhymehiphop.com/feed/",
-   "status": "no stories",
+   "status": "URLError",
    "stories": 0
   },
   "The Fresh Committee": {
@@ -2058,8 +2058,8 @@
   },
   "Iron Fist Magazine": {
    "url": "http://www.ironfistzine.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Screamer Magazine": {
    "url": "https://screamermagazine.com/feed/",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "ok",
-   "stories": 14
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -2588,7 +2588,7 @@
   },
   "The Rock Source": {
    "url": "https://rocksourcemagazine.com/feed/",
-   "status": "no stories",
+   "status": "URLError",
    "stories": 0
   },
   "Still in Rock": {
@@ -2958,8 +2958,8 @@
   },
   "Roots Music Canada": {
    "url": "https://www.rootsmusic.ca/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Dominionated": {
    "url": "https://dominionated.ca/feed/",
@@ -2968,7 +2968,7 @@
   },
   "PeteHatesMusic": {
    "url": "https://petehatesmusic.com/feed/",
-   "status": "HTTPError 522",
+   "status": "not a feed",
    "stories": 0
   },
   "Weird Canada": {
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 404",
+   "status": "HTTPError 522",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -3558,8 +3558,8 @@
   },
   "Audio Mentor": {
    "url": "https://www.audiomentor.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Recording Connection": {
    "url": "https://recordingconnection.com/blog/feed/",
@@ -3728,7 +3728,7 @@
   },
   "Horizontalpitch": {
    "url": "https://www.horizontalpitch.com/feed/",
-   "status": "HTTPError 401",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Synth Evolution": {
@@ -4058,8 +4058,8 @@
   },
   "Pats Music Blog": {
    "url": "https://www.patsmusic.com.au/blog/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Acoustic Shoppe Blog": {
    "url": "https://theacousticshoppe.com/a/blog/feed?limit=10",
@@ -4563,8 +4563,8 @@
   },
   "DMY": {
    "url": "https://dmy.co/feed",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Digiindie": {
    "url": "https://digiindie.com/feed/",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "punk rock and UFOs": {
