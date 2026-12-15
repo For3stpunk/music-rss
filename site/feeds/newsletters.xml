@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 4 recent stories across the music media directory.</description>
-<lastBuildDate>Mon, 14 Dec 2026 19:38:52 +0000</lastBuildDate>
+<description>Newsletters from 2 recent stories across the music media directory.</description>
+<lastBuildDate>Tue, 15 Dec 2026 15:30:24 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): Tell Me Your Picks for the Best Movies, Music, Books, TV Series of 2026</title>
 <link>https://www.honest-broker.com/p/tell-me-your-picks-for-the-best-movies</link>
@@ -23,24 +23,6 @@
 <category>Music newsletter</category>
 <description>Something happened ten years ago, and we are still paying the price</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!RyU-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa14ccaff-8374-4f9a-8c27-44306073b523_3840x2810.jpeg"/>
-</item>
-<item>
-<title>I Think We&#x27;re Alone Now (Tegan and Sara): CHRISTMESS COMMENTARY!</title>
-<link>https://teganandsara.substack.com/p/christmess-commentary</link>
-<guid isPermaLink="true">https://teganandsara.substack.com/p/christmess-commentary</guid>
-<pubDate>Tue, 08 Dec 2026 14:02:46 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Dig into our two new videos with me!</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!AExu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ba2c9e8-ed29-43f5-90de-490b5ec92575_866x908.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Pioneer Works Is Probably Waiting for You to Get Bored</title>
-<link>https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting</guid>
-<pubDate>Tue, 08 Dec 2026 12:16:09 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Facing a tidal wave of criticism after doing business with Palantir, the Brooklyn-based cultural center is following the same crisis playbook as other embattled arts organizations.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/f4aa4a5d-b7d2-42c5-82ef-b24c52af65c4_3000x2000.jpeg"/>
 </item>
 </channel>
 </rss>

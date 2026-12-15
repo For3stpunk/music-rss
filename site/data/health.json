@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:38:52+00:00",
+ "updated": "2026-12-15T15:30:24+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1108,8 +1108,8 @@
   },
   "Raptology": {
    "url": "https://raptology.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "HTTPError 404",
+   "stories": 0
   },
   "VIBE": {
    "url": "https://www.vibe.com/c/music/feed/",
@@ -1153,8 +1153,8 @@
   },
   "Indian Music Industry": {
    "url": "https://indianmi.org/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Music Business Research": {
    "url": "https://musicbusinessresearch.wordpress.com/feed/",
@@ -1898,8 +1898,8 @@
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Antihero Magazine": {
    "url": "https://www.antiheromagazine.com/feed/",
@@ -2003,7 +2003,7 @@
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "No Clean Singing": {
@@ -2118,8 +2118,8 @@
   },
   "Jazz Weekly": {
    "url": "https://jazzweekly.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Jazz Profiles": {
    "url": "https://jazzprofiles.blogspot.com/feeds/posts/default",
@@ -2363,7 +2363,7 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "TimeoutError",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "Classical KDFC": {
@@ -2573,7 +2573,7 @@
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
-   "status": "HTTPError 526",
+   "status": "HTTPError 522",
    "stories": 0
   },
   "Wired Head News": {
@@ -2628,8 +2628,8 @@
   },
   "Rated R&B": {
    "url": "https://ratedrnb.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Fresh Hip-Hop & R&B": {
    "url": "http://www.freshhiphoprnb.com/feed/",
@@ -3468,8 +3468,8 @@
   },
   "SonicScoop": {
    "url": "https://sonicscoop.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Make Pop Music": {
    "url": "https://www.makepopmusic.com/blog-feed.xml",
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 522",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -4763,8 +4763,8 @@
   },
   "Pa La Cultura": {
    "url": "https://plcultura.com/category/musichistory/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Music Review World": {
    "url": "https://musicreviewworld.com/music/latin-music/feed/",
@@ -5058,8 +5058,8 @@
   },
   "Jon Wilks": {
    "url": "https://www.jonwilks.online/blog?format=rss",
-   "status": "ok",
-   "stories": 20
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "The Guardian » Folk": {
    "url": "https://www.theguardian.com/music/folk/rss",
@@ -5393,7 +5393,7 @@
   },
   "Reggae Steady Ska": {
    "url": "https://reggae-steady-ska.com/feed/",
-   "status": "no stories",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Reggae Report": {
