@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:51:27+00:00",
+ "updated": "2026-12-17T10:05:59+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -283,8 +283,8 @@
   },
   "Saving Country Music": {
    "url": "https://savingcountrymusic.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "The Boot": {
    "url": "https://theboot.com/feed/",
@@ -383,8 +383,8 @@
   },
   "That Music Magazine": {
    "url": "https://thatmusicmag.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "American Pancake": {
    "url": "https://www.blogger.com/feeds/8878043061737156147/posts/default",
@@ -398,8 +398,8 @@
   },
   "Sound Check Entertainment": {
    "url": "https://www.soundcheckentertainment.ca/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Music 3.0": {
    "url": "https://feeds.feedburner.com/Music30",
@@ -653,8 +653,8 @@
   },
   "Jamsphere": {
    "url": "https://jamsphere.com/feed",
-   "status": "ok",
-   "stories": 19
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "It's All Indie": {
    "url": "https://feeds.feedburner.com/ItsAllIndie",
@@ -738,8 +738,8 @@
   },
   "NoEsFm": {
    "url": "https://noesfm.com/feed/",
-   "status": "ok",
-   "stories": 7
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Neon Filler": {
    "url": "http://www.neonfiller.com/wordpress/?feed=rss2",
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 404",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -838,8 +838,8 @@
   },
   "Wolf in a Suit": {
    "url": "https://wolfinasuit.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Edge of Arcady": {
    "url": "https://edgeofarcady.com/feed/",
@@ -863,7 +863,7 @@
   },
   "Indie Music Women": {
    "url": "https://indiemusicwomen.com/feed/",
-   "status": "HTTPError 403",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "Sac.Indie.Music": {
@@ -1038,7 +1038,7 @@
   },
   "Ear To The Ground Music": {
    "url": "https://www.eartothegroundmusic.co/feed/",
-   "status": "URLError",
+   "status": "HTTPError 415",
    "stories": 0
   },
   "Largehearted Boy": {
@@ -1488,8 +1488,8 @@
   },
   "The Rap Scene": {
    "url": "https://therapscene.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Upcoming Hip-Hop": {
    "url": "http://upcominghiphop.net/feed/",
@@ -1863,8 +1863,8 @@
   },
   "Loaded Radio": {
    "url": "https://loadedradio.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Metal Shout": {
    "url": "https://metalshout.com/feed/",
@@ -1898,8 +1898,8 @@
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Antihero Magazine": {
    "url": "https://www.antiheromagazine.com/feed/",
@@ -1958,7 +1958,7 @@
   },
   "Kronos Mortus": {
    "url": "https://kronosmortusnews.com/feed/",
-   "status": "HTTPError 403",
+   "status": "HTTPError 415",
    "stories": 0
   },
   "Wonderbox Metal": {
@@ -1998,8 +1998,8 @@
   },
   "Piercing Metal": {
    "url": "https://www.piercingmetal.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
@@ -2073,8 +2073,8 @@
   },
   "The Moshville Times": {
    "url": "https://www.moshville.co.uk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "CVLT Nation": {
    "url": "https://cvltnation.com/category/music/feed/",
@@ -2098,8 +2098,8 @@
   },
   "Loud Online (Loud Mag)": {
    "url": "http://loudmag.com.au/feed/",
-   "status": "not a feed",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "All About The Rock": {
    "url": "https://allabouttherock.co.uk/feed/",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 14
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -2393,7 +2393,7 @@
   },
   "Paste": {
    "url": "https://www.pastemagazine.com/music/rss",
-   "status": "HTTPError 404",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "HM Magazine": {
@@ -2413,8 +2413,8 @@
   },
   "ClassicRockHistory.com": {
    "url": "https://www.classicrockhistory.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Get Ready to ROCK!": {
    "url": "https://getreadytorock.me.uk/blog/feed",
@@ -2563,8 +2563,8 @@
   },
   "Rock and Blues Muse": {
    "url": "https://www.rockandbluesmuse.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "antiMusic": {
    "url": "https://feeds.feedburner.com/antiMusicNews",
@@ -2608,8 +2608,8 @@
   },
   "Go Venue Magazine": {
    "url": "https://www.govenuemagazine.com/feed/",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Montreal Rocks": {
    "url": "https://montrealrocks.ca/feed/",
@@ -2643,8 +2643,8 @@
   },
   "Def Pen": {
    "url": "https://defpen.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Soul In Stereo": {
    "url": "https://soulinstereo.com/feed",
@@ -2668,8 +2668,8 @@
   },
   "DJ Rob Blog": {
    "url": "https://djrobblog.com/archives/category/black-music-commentary/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "RNB Nerd": {
    "url": "https://www.rnbnerd.com/blog?format=rss",
@@ -2758,8 +2758,8 @@
   },
   "Popfad": {
    "url": "https://popfadblog.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Popdose": {
    "url": "https://popdose.com/category/music/feed/",
@@ -2843,8 +2843,8 @@
   },
   "Primal Music Blog": {
    "url": "https://primalmusicblog.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Record Crates United": {
    "url": "https://recordcratesunited.com/category/alternative-music/feed/",
@@ -2968,7 +2968,7 @@
   },
   "PeteHatesMusic": {
    "url": "https://petehatesmusic.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Weird Canada": {
@@ -2993,8 +2993,8 @@
   },
   "Nashville Music Guide": {
    "url": "https://nashvillemusicguide.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Nashville Lifestyles – Music": {
    "url": "https://nashvillelifestyles.com/entertainment/music/index.rss",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3038,12 +3038,12 @@
   },
   "Think Country": {
    "url": "https://thinkcountrymusic.com/feed/",
-   "status": "HTTPError 403",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "NashvilleGab": {
    "url": "https://nashvillegab.com/feed/",
-   "status": "HTTPError 415",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "FreeCCM": {
@@ -3069,7 +3069,7 @@
   "The New York Times – Music": {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
    "status": "ok",
-   "stories": 25
+   "stories": 24
   },
   "New York Post – Music": {
    "url": "https://nypost.com/music/feed/",
@@ -3168,8 +3168,8 @@
   },
   "When We Dip": {
    "url": "https://whenwedip.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Pressure Radio": {
    "url": "https://pressureradio.com/blog/feed/",
@@ -3183,7 +3183,7 @@
   },
   "House Music With Love": {
    "url": "https://www.housemusicwithlove.com/feed",
-   "status": "not a feed",
+   "status": "HTTPError 415",
    "stories": 0
   },
   "Afro House King": {
@@ -3218,8 +3218,8 @@
   },
   "STUDIO": {
    "url": "https://wearestudio.fr/feed/",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "drumandbass.de": {
    "url": "https://feeds.feedburner.com/drumandbass_de",
@@ -3388,8 +3388,8 @@
   },
   "Frequency State": {
    "url": "https://electronica.org.uk/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Onyx Music Reviews": {
    "url": "https://onyxmusicreviews.com/tag/experimental/feed/",
@@ -4003,8 +4003,8 @@
   },
   "DJ Premier Blog": {
    "url": "https://www.djpremierblog.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Juno Daily": {
    "url": "https://www.juno.co.uk/junodaily/feed/",
@@ -4033,13 +4033,13 @@
   },
   "Eason Music Blog": {
    "url": "https://www.easonmusicschool.com/blog/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "cigilovic.com": {
    "url": "https://cigilovic.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Kadence Blog": {
    "url": "https://kadence.in/feed/",
@@ -4058,8 +4058,8 @@
   },
   "Pats Music Blog": {
    "url": "https://www.patsmusic.com.au/blog/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Acoustic Shoppe Blog": {
    "url": "https://theacousticshoppe.com/a/blog/feed?limit=10",
@@ -4123,8 +4123,8 @@
   },
   "Bret Pimentel, woodwinds": {
    "url": "https://bretpimentel.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Trumpet Blog": {
    "url": "https://www.thetrumpetblog.com/category/product-reviews/feed/",
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4318,7 +4318,7 @@
   },
   "Drum Teachers UK": {
    "url": "https://www.drumteachers.co.uk/feed/",
-   "status": "URLError",
+   "status": "HTTPError 415",
    "stories": 0
   },
   "dD Drums Blog": {
@@ -4363,8 +4363,8 @@
   },
   "Gear4music Blog": {
    "url": "https://www.gear4music.com/blog/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Drum Broker Blog": {
    "url": "https://hiphopdrumsamples.com/blogs/the-drum-broker-blog.atom",
@@ -4398,8 +4398,8 @@
   },
   "digitalDrummer Magazine": {
    "url": "https://digitaldrummermag.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Beat It": {
    "url": "https://en.beatit.tv/feed/",
@@ -4413,8 +4413,8 @@
   },
   "Sick Drummer Magazine": {
    "url": "https://sickdrummermagazine.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Worship Drummer": {
    "url": "https://worshipdrummer.com/feed/",
@@ -4483,12 +4483,12 @@
   },
   "Grayspark Academy": {
    "url": "https://academy.gray-spark.com/blog/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Waves Blog": {
    "url": "https://www.waves.com/blog?rss=magazine",
-   "status": "not a feed",
+   "status": "TimeoutError",
    "stories": 0
   },
   "AES Blog": {
@@ -4603,8 +4603,8 @@
   },
   "Kpoppie": {
    "url": "https://kpoppie.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "KpopStarz": {
    "url": "https://www.kpopstarz.com/rss/archives/archives.xml",
@@ -4623,8 +4623,8 @@
   },
   "Seoulbeats": {
    "url": "https://seoulbeats.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "K Crush America": {
    "url": "https://www.kcrush.com/feed/",
@@ -4793,8 +4793,8 @@
   },
   "Blues Blast Magazine": {
    "url": "https://www.bluesblastmagazine.com/feed/",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Living Blues": {
    "url": "https://livingblues.com/feed/",
@@ -4948,12 +4948,12 @@
   },
   "Document Records": {
    "url": "https://thedocumentrecordsstore.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "BluesBlues": {
    "url": "https://www.bluesblues.co.uk//feed/rss2",
-   "status": "URLError",
+   "status": "HTTPError 400",
    "stories": 0
   },
   "Jazz Blues News": {
@@ -4968,8 +4968,8 @@
   },
   "WPR » Folk": {
    "url": "https://www.wpr.org/topic/music/folk/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Folk Alley": {
    "url": "https://folkalley.com/feed/",
@@ -5103,8 +5103,8 @@
   },
   "Folk Radio UK / KLOF Magazine": {
    "url": "https://www.folkradio.co.uk/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 14
   },
   "Spiral Earth": {
    "url": "https://spiralearth.co.uk/feed/",
@@ -5128,13 +5128,13 @@
   },
   "Folk Music Ontario": {
    "url": "https://www.folkmusicontario.ca/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Punk World Views": {
    "url": "https://punkworldviews.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Scene Point Blank": {
    "url": "https://www.scenepointblank.com/blog/rss/",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "punk rock and UFOs": {
@@ -5218,8 +5218,8 @@
   },
   "Punk Rock Philosophy": {
    "url": "https://punkrockphilosophy.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Unite Asia": {
    "url": "https://uniteasia.org/feed/",
@@ -5303,8 +5303,8 @@
   },
   "Jamworld876": {
    "url": "https://www.jamworld876.net/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Pier Magazine": {
    "url": "https://thepier.org/feed/",
@@ -5318,8 +5318,8 @@
   },
   "DancehallMag": {
    "url": "https://www.dancehallmag.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Reggae Festival Guide": {
    "url": "https://reggaefestivalguide.com/feed/",
@@ -5398,13 +5398,13 @@
   },
   "Reggae Report": {
    "url": "https://reggaereport.com/feed/",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 4
   },
   "Reggaeneracija": {
    "url": "https://reggaeneracija.me/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Revival Reggae": {
    "url": "https://revivalreggae.com/feed/",
@@ -5478,8 +5478,8 @@
   },
   "Unorthodox Reviews": {
    "url": "https://unorthodoxreviews.com/feed",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Bibliolore": {
    "url": "https://bibliolore.org/feed/",
