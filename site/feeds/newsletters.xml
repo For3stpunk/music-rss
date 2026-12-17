@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 11 recent stories across the music media directory.</description>
-<lastBuildDate>Thu, 17 Dec 2026 10:05:59 +0000</lastBuildDate>
+<description>Newsletters from 10 recent stories across the music media directory.</description>
+<lastBuildDate>Thu, 17 Dec 2026 17:59:10 +0000</lastBuildDate>
 <item>
 <title>First Floor (Shawn Reynaldo): OWA – Heavenbloc</title>
 <link>https://firstfloor.substack.com/p/owa-heavenbloc</link>
@@ -95,15 +95,6 @@
 <category>Music newsletter</category>
 <description>“Christmas is actually still ages away so calm down”</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fShz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb35e00d0-6120-44f1-9b74-f80475c40b40_800x800.png"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): First Floor #340 – The Shrinking Appeal of Year-End Lists</title>
-<link>https://firstfloor.substack.com/p/first-floor-340-the-shrinking-appeal</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/first-floor-340-the-shrinking-appeal</guid>
-<pubDate>Thu, 10 Dec 2026 12:34:14 +0000</pubDate>
-<category>Music newsletter</category>
-<description>A few thoughts on the growing futility of declaring anything to be the “best,” plus a round-up of the latest news and a fresh slate of recommended new releases.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/fcf328af-4cea-424d-ab5f-db2cebdaf3a8_1456x1048.png"/>
 </item>
 </channel>
 </rss>
