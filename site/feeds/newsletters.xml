@@ -4,8 +4,17 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 13 recent stories across the music media directory.</description>
-<lastBuildDate>Wed, 16 Dec 2026 19:31:16 +0000</lastBuildDate>
+<description>Newsletters from 10 recent stories across the music media directory.</description>
+<lastBuildDate>Thu, 17 Dec 2026 01:51:27 +0000</lastBuildDate>
+<item>
+<title>First Floor (Shawn Reynaldo): First Floor’s Favorite Releases of 2026</title>
+<link>https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920</link>
+<guid isPermaLink="true">https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920</guid>
+<pubDate>Wed, 16 Dec 2026 11:29:46 +0000</pubDate>
+<category>Music newsletter</category>
+<description>Bringing list season to an end with a rundown of the albums and EPs that I liked the most this year.</description>
+<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/2df4bda7-bd85-4140-9664-b61aac28efa8_1456x1048.jpeg"/>
+</item>
 <item>
 <title>I Think We&#x27;re Alone Now (Tegan and Sara): Merry Christmess with World of Zoe</title>
 <link>https://teganandsara.substack.com/p/merry-christmess-with-world-of-zoe</link>
@@ -86,42 +95,6 @@
 <category>Music newsletter</category>
 <description>A few thoughts on the growing futility of declaring anything to be the “best,” plus a round-up of the latest news and a fresh slate of recommended new releases.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/fcf328af-4cea-424d-ab5f-db2cebdaf3a8_1456x1048.png"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Margaux Gazur – Over There</title>
-<link>https://firstfloor.substack.com/p/margaux-gazur-over-there</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/margaux-gazur-over-there</guid>
-<pubDate>Wed, 09 Dec 2026 22:15:07 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Music from Memory</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!qhmJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F314c5ea1-cac6-4ca0-81fb-4c05a94dcb44_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): soccer Committee &amp; Fergus Jones – belongs</title>
-<link>https://firstfloor.substack.com/p/soccer-committee-and-fergus-jones</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/soccer-committee-and-fergus-jones</guid>
-<pubDate>Wed, 09 Dec 2026 20:07:02 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Scenic Route</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!wjlm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96504c5d-65c1-4a5a-a8e7-94dc7dec4597_1456x1048.jpeg"/>
-</item>
-<item>
-<title>The Honest Broker (Ted Gioia): The Algorithm Problem Is Much Worse Than You Think</title>
-<link>https://www.honest-broker.com/p/the-algorithm-problem-is-much-worse</link>
-<guid isPermaLink="true">https://www.honest-broker.com/p/the-algorithm-problem-is-much-worse</guid>
-<pubDate>Wed, 09 Dec 2026 19:45:19 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Something happened ten years ago, and we are still paying the price</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!RyU-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa14ccaff-8374-4f9a-8c27-44306073b523_3840x2810.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): suzu – Axiology</title>
-<link>https://firstfloor.substack.com/p/suzu-axiology</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/suzu-axiology</guid>
-<pubDate>Wed, 09 Dec 2026 19:30:29 +0000</pubDate>
-<category>Music newsletter</category>
-<description>core:ode</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!_kxn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F207dbaa5-d5a1-4c3e-a047-becb93318703_1456x1048.jpeg"/>
 </item>
 </channel>
 </rss>
