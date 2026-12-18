@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 11 recent stories across the music media directory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 05:37:54 +0000</lastBuildDate>
+<description>Newsletters from 10 recent stories across the music media directory.</description>
+<lastBuildDate>Fri, 18 Dec 2026 13:01:16 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): My 16 Favorite Online Articles of 2026</title>
 <link>https://www.honest-broker.com/p/my-16-favorite-online-articles-of</link>
@@ -95,15 +95,6 @@
 <category>Music newsletter</category>
 <description>BTS Video Commentary! Let’s get nostalgic!</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!8bzb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf8d6dfa-9334-4043-8c1e-17ce565da4ae_3024x4032.jpeg"/>
-</item>
-<item>
-<title>The New Cue: The New Cue #650 December 11: Kojaque, Nils Frahm, Valley, Madra Salach, Kaeto with a capital K</title>
-<link>https://thenewcue.substack.com/p/the-new-cue-650-december-11-kojaque</link>
-<guid isPermaLink="true">https://thenewcue.substack.com/p/the-new-cue-650-december-11-kojaque</guid>
-<pubDate>Fri, 11 Dec 2026 10:01:18 +0000</pubDate>
-<category>Music newsletter</category>
-<description>“Christmas is actually still ages away so calm down”</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fShz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb35e00d0-6120-44f1-9b74-f80475c40b40_800x800.png"/>
 </item>
 </channel>
 </rss>
