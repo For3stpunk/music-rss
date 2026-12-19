@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:50:59+00:00",
+ "updated": "2026-12-19T00:41:00+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -148,8 +148,8 @@
   },
   "The Boombox": {
    "url": "https://theboombox.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Underground Hip Hop Blog": {
    "url": "https://undergroundhiphopblog.com/feed/",
@@ -363,8 +363,8 @@
   },
   "NgGospel": {
    "url": "https://nggospel.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Brighton Music Blog": {
    "url": "https://brightonmusicblog.co.uk/feed/",
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 404",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -913,8 +913,8 @@
   },
   "Synthian": {
    "url": "https://synthian.net/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Dave Rave": {
    "url": "https://daverave.co.uk/feed/",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "HTTPError 429",
+   "status": "not a feed",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -1858,8 +1858,8 @@
   },
   "Decibel": {
    "url": "https://www.decibelmagazine.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Loaded Radio": {
    "url": "https://loadedradio.com/feed/",
@@ -2043,7 +2043,7 @@
   },
   "Rock'N'Growl": {
    "url": "https://www.rockngrowl.com/feed",
-   "status": "not a feed",
+   "status": "TimeoutError",
    "stories": 0
   },
   "Metal Bandcamp": {
@@ -2438,7 +2438,7 @@
   },
   "Classic Rock Music Blog": {
    "url": "https://classicrockmusicblog.com/feed/",
-   "status": "TimeoutError",
+   "status": "HTTPError 525",
    "stories": 0
   },
   "Vintage Rock": {
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 404",
+   "status": "HTTPError 521",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -3558,8 +3558,8 @@
   },
   "Audio Mentor": {
    "url": "https://www.audiomentor.com/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Recording Connection": {
    "url": "https://recordingconnection.com/blog/feed/",
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4693,12 +4693,12 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
-   "status": "HTTPError 404",
+   "status": "HTTPError 522",
    "stories": 0
   },
   "Korean Indie": {
@@ -4778,8 +4778,8 @@
   },
   "Your Latin Radio": {
    "url": "https://www.yourlatinradio.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 7
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "BELatina": {
    "url": "https://belatina.com/category/popscene/music/feed/",
