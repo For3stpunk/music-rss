@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 10 recent stories across the music media directory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 09:25:50 +0000</lastBuildDate>
+<description>Newsletters from 9 recent stories across the music media directory.</description>
+<lastBuildDate>Sat, 19 Dec 2026 17:12:52 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): My 16 Favorite Online Articles of 2026</title>
 <link>https://www.honest-broker.com/p/my-16-favorite-online-articles-of</link>
@@ -86,15 +86,6 @@
 <category>Music newsletter</category>
 <description>It’s Open Mic Day at The Honest Broker</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!61vD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F847ed050-2082-4560-9442-ff3a73a8746b_1338x716.webp"/>
-</item>
-<item>
-<title>I Think We&#x27;re Alone Now (Tegan and Sara): MAKE YOU MINE THIS SEASON!</title>
-<link>https://teganandsara.substack.com/p/make-you-mine-this-season</link>
-<guid isPermaLink="true">https://teganandsara.substack.com/p/make-you-mine-this-season</guid>
-<pubDate>Sat, 12 Dec 2026 14:02:30 +0000</pubDate>
-<category>Music newsletter</category>
-<description>BTS Video Commentary! Let’s get nostalgic!</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!8bzb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf8d6dfa-9334-4043-8c1e-17ce565da4ae_3024x4032.jpeg"/>
 </item>
 </channel>
 </rss>
