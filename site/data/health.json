@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:41:00+00:00",
+ "updated": "2026-12-19T09:25:50+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -363,8 +363,8 @@
   },
   "NgGospel": {
    "url": "https://nggospel.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Brighton Music Blog": {
    "url": "https://brightonmusicblog.co.uk/feed/",
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 429",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -913,8 +913,8 @@
   },
   "Synthian": {
    "url": "https://synthian.net/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Dave Rave": {
    "url": "https://daverave.co.uk/feed/",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -1678,8 +1678,8 @@
   },
   "Insomniac (insomniafm)": {
    "url": "https://www.insomniafm.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "NYC Ravers": {
    "url": "https://www.nycravers.com/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1858,8 +1858,8 @@
   },
   "Decibel": {
    "url": "https://www.decibelmagazine.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Loaded Radio": {
    "url": "https://loadedradio.com/feed/",
@@ -1878,8 +1878,8 @@
   },
   "HEAVY Magazine": {
    "url": "https://heavymag.com.au/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Antichrist Metalzine": {
    "url": "https://antichristmagazine.com/feed/",
@@ -1988,8 +1988,8 @@
   },
   "Metal Storm": {
    "url": "https://metalstorm.net/rss/news.xml",
-   "status": "ok",
-   "stories": 15
+   "status": "HTTPError 429",
+   "stories": 0
   },
   "Infrared Magazine": {
    "url": "https://infraredmag.com/feed/",
@@ -2003,7 +2003,7 @@
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "No Clean Singing": {
@@ -2043,7 +2043,7 @@
   },
   "Rock'N'Growl": {
    "url": "https://www.rockngrowl.com/feed",
-   "status": "TimeoutError",
+   "status": "not a feed",
    "stories": 0
   },
   "Metal Bandcamp": {
@@ -2569,7 +2569,7 @@
   "antiMusic": {
    "url": "https://feeds.feedburner.com/antiMusicNews",
    "status": "ok",
-   "stories": 22
+   "stories": 21
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
@@ -2958,8 +2958,8 @@
   },
   "Roots Music Canada": {
    "url": "https://www.rootsmusic.ca/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Dominionated": {
    "url": "https://dominionated.ca/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3538,7 +3538,7 @@
   },
   "ProducerHawk": {
    "url": "https://producerhawk.com/feed/",
-   "status": "HTTPError 521",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "CDM Create Digital Music": {
@@ -3558,8 +3558,8 @@
   },
   "Audio Mentor": {
    "url": "https://www.audiomentor.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Recording Connection": {
    "url": "https://recordingconnection.com/blog/feed/",
@@ -4558,8 +4558,8 @@
   },
   "British Hip Hop": {
    "url": "https://www.britishhiphop.co.uk/features/articles/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "DMY": {
    "url": "https://dmy.co/feed",
@@ -4698,7 +4698,7 @@
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
-   "status": "HTTPError 522",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Korean Indie": {
@@ -4778,8 +4778,8 @@
   },
   "Your Latin Radio": {
    "url": "https://www.yourlatinradio.com/category/blog/feed/",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 7
   },
   "BELatina": {
    "url": "https://belatina.com/category/popscene/music/feed/",
@@ -5538,8 +5538,8 @@
   },
   "Playlistgh": {
    "url": "https://playlistgh.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Afrobeats Intelligence": {
    "url": "https://afrobeatsintelligence.substack.com/feed",
