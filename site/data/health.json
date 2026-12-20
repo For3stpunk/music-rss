@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:37:25+00:00",
+ "updated": "2026-12-20T19:25:44+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -138,7 +138,7 @@
   },
   "This Is RnB": {
    "url": "https://thisisrnb.com/feed/",
-   "status": "HTTPError 500",
+   "status": "URLError",
    "stories": 0
   },
   "Fake Shore Drive": {
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 404",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -1898,8 +1898,8 @@
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Antihero Magazine": {
    "url": "https://www.antiheromagazine.com/feed/",
@@ -2513,8 +2513,8 @@
   },
   "Power of Prog": {
    "url": "https://powerofprog.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Prog Sphere": {
    "url": "https://www.prog-sphere.com/feed/",
@@ -3598,8 +3598,8 @@
   },
   "MusicTech": {
    "url": "https://musictech.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "AudioMelody": {
    "url": "https://feeds.feedburner.com/audiomelody",
@@ -3943,8 +3943,8 @@
   },
   "In Audio Works": {
    "url": "https://inaudioworks.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "DJ Producers": {
    "url": "https://www.djproducers.it/feed/",
@@ -3998,7 +3998,7 @@
   },
   "DJResource": {
    "url": "https://www.djresource.eu/rss-news.php",
-   "status": "HTTPError 500",
+   "status": "TimeoutError",
    "stories": 0
   },
   "DJ Premier Blog": {
@@ -4053,8 +4053,8 @@
   },
   "Music Instrument News": {
    "url": "https://www.musicinstrumentnews.co.uk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Pats Music Blog": {
    "url": "https://www.patsmusic.com.au/blog/feed/",
@@ -4393,8 +4393,8 @@
   },
   "Drummer's Review": {
    "url": "https://drummersreview.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "digitalDrummer Magazine": {
    "url": "https://digitaldrummermag.com/feed/",
@@ -4433,8 +4433,8 @@
   },
   "The UK Drum Show": {
    "url": "https://theukdrumshow.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "drum-tec Blog": {
    "url": "https://www.drum-tec.com/blog/news?sRss=1",
@@ -4558,8 +4558,8 @@
   },
   "British Hip Hop": {
    "url": "https://www.britishhiphop.co.uk/features/articles/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "DMY": {
    "url": "https://dmy.co/feed",
@@ -4803,8 +4803,8 @@
   },
   "Bman's Blues Report": {
    "url": "https://www.bmansbluesreport.com/feeds/posts/default?alt=rss",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "PhillyCheeze's Rock & Blues": {
    "url": "https://phillycheezeblues.blogspot.com/feeds/posts/default",
@@ -5538,8 +5538,8 @@
   },
   "Playlistgh": {
    "url": "https://playlistgh.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Afrobeats Intelligence": {
    "url": "https://afrobeatsintelligence.substack.com/feed",
