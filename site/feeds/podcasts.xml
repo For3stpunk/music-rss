@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Podcasts</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/podcasts.xml" rel="self" type="application/rss+xml"/>
-<description>Podcasts from 10 recent stories across the music media directory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 00:31:41 +0000</lastBuildDate>
+<description>Podcasts from 9 recent stories across the music media directory.</description>
+<lastBuildDate>Mon, 21 Dec 2026 10:53:30 +0000</lastBuildDate>
 <item>
 <title>World Cafe Words and Music: 5 songs that shaped professional prankster Oobah Butler</title>
 <link>https://www.npr.org/2026/12/18/nx-s1-6075927/songs-that-shaped-oobah-butler</link>
@@ -82,14 +82,6 @@
 <pubDate>Mon, 14 Dec 2026 22:43:54 +0000</pubDate>
 <category>Music podcast</category>
 <description>And The Update Is...a weekly beat on the industry. Hosted on Acast. See acast.com/privacy for more information.</description>
-</item>
-<item>
-<title>Sticky Notes: The Classical Music Podcast: Beethoven Symphony No. 3, &quot;Eroica&quot; (Remastered)</title>
-<link>https://stickynotespodcast.libsyn.com/beethoven-symphony-no-3-eroica-0</link>
-<guid isPermaLink="true">https://stickynotespodcast.libsyn.com/beethoven-symphony-no-3-eroica-0</guid>
-<pubDate>Mon, 14 Dec 2026 03:47:00 +0000</pubDate>
-<category>Music podcast</category>
-<description>Hello and Welcome to Sticky Notes, the classical music podcast. For the next couple of months, while I&#x27;m on hiatus due to the birth of my second child, we&#x27;re going to be covering Beethoven&#x27;s 9 symphonies in advance of 2027, the 200th anniversary of his death. For long-time listen</description>
 </item>
 </channel>
 </rss>
