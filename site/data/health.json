@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:25:46+00:00",
+ "updated": "2026-12-23T19:09:04+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1034,7 +1034,7 @@
   "Los Angeles Times – Music": {
    "url": "https://www.latimes.com/entertainment-arts/music.rss",
    "status": "ok",
-   "stories": 17
+   "stories": 16
   },
   "Ear To The Ground Music": {
    "url": "https://www.eartothegroundmusic.co/feed/",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -1738,8 +1738,8 @@
   },
   "youBEAT": {
    "url": "https://www.youbeat.it/en/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Waveform Transmitter": {
    "url": "https://thewaveformtransmitter.com/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1898,8 +1898,8 @@
   },
   "ThePRP": {
    "url": "https://www.theprp.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Antihero Magazine": {
    "url": "https://www.antiheromagazine.com/feed/",
@@ -2363,7 +2363,7 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "HTTPError 500",
+   "status": "TimeoutError",
    "stories": 0
   },
   "Classical KDFC": {
@@ -2868,8 +2868,8 @@
   },
   "HipHopCanada": {
    "url": "https://hiphopcanada.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Spill Magazine": {
    "url": "http://spillmagazine.com/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 429",
+   "stories": 0
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3069,7 +3069,7 @@
   "The New York Times – Music": {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
    "status": "ok",
-   "stories": 22
+   "stories": 23
   },
   "New York Post – Music": {
    "url": "https://nypost.com/music/feed/",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -4058,8 +4058,8 @@
   },
   "Pats Music Blog": {
    "url": "https://www.patsmusic.com.au/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Acoustic Shoppe Blog": {
    "url": "https://theacousticshoppe.com/a/blog/feed?limit=10",
@@ -4298,8 +4298,8 @@
   },
   "Barking Drum": {
    "url": "https://barkingdrum.com/category/blog/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Drum Set Tips": {
    "url": "https://drumsettips.org/feed/",
@@ -4653,8 +4653,8 @@
   },
   "Tokki Star": {
    "url": "https://tokkistar.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Kpop Wise": {
    "url": "https://www.kpopwise.com/feeds/posts/default",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -4803,8 +4803,8 @@
   },
   "Bman's Blues Report": {
    "url": "https://www.bmansbluesreport.com/feeds/posts/default?alt=rss",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "PhillyCheeze's Rock & Blues": {
    "url": "https://phillycheezeblues.blogspot.com/feeds/posts/default",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 503",
    "stories": 0
   },
   "punk rock and UFOs": {

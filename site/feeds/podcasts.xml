@@ -4,8 +4,17 @@
 <title>B-Side Music RSS: Podcasts</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/podcasts.xml" rel="self" type="application/rss+xml"/>
-<description>Podcasts from 9 recent stories across the music media directory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 10:25:46 +0000</lastBuildDate>
+<description>Podcasts from 8 recent stories across the music media directory.</description>
+<lastBuildDate>Wed, 23 Dec 2026 19:09:04 +0000</lastBuildDate>
+<item>
+<title>World Cafe Words and Music: Sam and Louise Sullivan make pop songs that feel like old favorites</title>
+<link>https://www.npr.org/2026/12/23/nx-s1-6075952/sam-and-louise-sullivan-album-love-and-devotion</link>
+<guid isPermaLink="true">https://www.npr.org/2026/12/23/nx-s1-6075952/sam-and-louise-sullivan-album-love-and-devotion</guid>
+<pubDate>Wed, 23 Dec 2026 13:30:00 +0000</pubDate>
+<category>Music podcast</category>
+<description>The sibling duo from Philadelphia, Pa., have been picking up a lot of buzz this year with their album Love &amp; Devotion. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy</description>
+<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3600x2025+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2F52%2F648c5c3f45b38d5c5b8368941036%2Fdbc141a5-3990-4326-85a1-fe11c3e6ac59.jpg"/>
+</item>
 <item>
 <title>Music Matters with Darrell Craig Harris: Cardinal Black&#x27;s Tom Hollister: Blues-Rock, Songwriting &amp; Second Sign of Life</title>
 <link>https://musicmatterswithDarrellCraigHarris.podbean.com/e/cardinal-blacks-tom-hollister-blues-rock-songwriting-second-sign-of-life/</link>
@@ -65,24 +74,6 @@
 <pubDate>Thu, 17 Dec 2026 10:40:40 +0000</pubDate>
 <category>Music podcast</category>
 <description>In the 5th and final part of The 1975 story so far we delve into the band&#x27;s 5th studio album &quot;Being Funny In A Foreign Language&quot; while we also take a look at the controversies that plagued Matty Healy over the past few years including his short lived relationship with pop megasta</description>
-</item>
-<item>
-<title>World Cafe Words and Music: Paul Spring wants to get in touch with the ghosts of music past</title>
-<link>https://www.npr.org/2026/12/16/nx-s1-6069445/paul-spring-album-barnstorm</link>
-<guid isPermaLink="true">https://www.npr.org/2026/12/16/nx-s1-6069445/paul-spring-album-barnstorm</guid>
-<pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
-<category>Music podcast</category>
-<description>On his new album, Barnstorm, the Minnesota singer-songwriter draws on Irish tradition and classical melodies to find something distinctly his own. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsors</description>
-<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3600x2025+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F66%2F0f1d6be84f0ca605dfb7add151c0%2F4a36842a-7f0d-4039-95f4-c18578ba1542.jpg"/>
-</item>
-<item>
-<title>All Songs Considered (NPR): Unpacking NPR Music&#x27;s song of the year</title>
-<link>https://www.npr.org/2026/12/16/nx-s1-6080376/unpacking-npr-musics-song-of-the-year</link>
-<guid isPermaLink="true">https://www.npr.org/2026/12/16/nx-s1-6080376/unpacking-npr-musics-song-of-the-year</guid>
-<pubDate>Wed, 16 Dec 2026 10:12:00 +0000</pubDate>
-<category>Music podcast</category>
-<description>Behold, the No. 1 song on NPR Music’s list of the best of 2026: “No Le Regales Tu Corazón” by Mon Laferte. It’s a sweeping, heart-wrenching exploration of the ways love can triumph over hardship — and for this week’s episode, NPR Music’s Anamaria Sayre sits down with the Chilean </description>
-<media:thumbnail url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Fd0%2F977d8fc04c6b89892bdc20ebf773%2Fa975bf32-c3a7-44be-ab68-baebbc3a1920.jpeg"/>
 </item>
 </channel>
 </rss>

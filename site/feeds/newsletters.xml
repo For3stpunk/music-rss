@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 10 recent stories across the music media directory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 10:25:46 +0000</lastBuildDate>
+<description>Newsletters from 9 recent stories across the music media directory.</description>
+<lastBuildDate>Wed, 23 Dec 2026 19:09:04 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): Forecast: What’s Coming in 2027</title>
 <link>https://www.honest-broker.com/p/forecast-whats-coming-in-2027</link>
@@ -86,15 +86,6 @@
 <category>Music newsletter</category>
 <description>Room40</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!TSPY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa353a830-0792-4df2-bceb-00eeb31c7bc1_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): First Floor’s Favorite Releases of 2026</title>
-<link>https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920</guid>
-<pubDate>Wed, 16 Dec 2026 11:29:46 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Bringing list season to an end with a rundown of the albums and EPs that I liked the most this year.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/2df4bda7-bd85-4140-9664-b61aac28efa8_1456x1048.jpeg"/>
 </item>
 </channel>
 </rss>
