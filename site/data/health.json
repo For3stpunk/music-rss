@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:29:41+00:00",
+ "updated": "2026-12-23T10:25:46+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1048,8 +1048,8 @@
   },
   "Alt Citizen": {
    "url": "http://altcitizen.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 12
   },
   "Powerpopaholic": {
    "url": "https://feeds.feedburner.com/Powerpopaholic",
@@ -1738,8 +1738,8 @@
   },
   "youBEAT": {
    "url": "https://www.youbeat.it/en/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Waveform Transmitter": {
    "url": "https://thewaveformtransmitter.com/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1948,8 +1948,8 @@
   },
   "Metalourgio": {
    "url": "https://www.metalourgio.com/feed/",
-   "status": "not a feed",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Metal Squadron": {
    "url": "https://metalsquadron.com/feed/",
@@ -1998,8 +1998,8 @@
   },
   "Piercing Metal": {
    "url": "https://www.piercingmetal.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "ok",
-   "stories": 14
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -2569,7 +2569,7 @@
   "antiMusic": {
    "url": "https://feeds.feedburner.com/antiMusicNews",
    "status": "ok",
-   "stories": 25
+   "stories": 18
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
@@ -2868,8 +2868,8 @@
   },
   "HipHopCanada": {
    "url": "https://hiphopcanada.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "The Spill Magazine": {
    "url": "http://spillmagazine.com/feed/",
@@ -2893,8 +2893,8 @@
   },
   "Sidewalk Hustle": {
    "url": "https://sidewalkhustle.com/category/music/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "If It Be Your Will": {
    "url": "http://www.ifitbeyourwill.ca/feeds/posts/default?alt=rss",
@@ -2958,8 +2958,8 @@
   },
   "Roots Music Canada": {
    "url": "https://www.rootsmusic.ca/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Dominionated": {
    "url": "https://dominionated.ca/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3069,7 +3069,7 @@
   "The New York Times – Music": {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
    "status": "ok",
-   "stories": 24
+   "stories": 22
   },
   "New York Post – Music": {
    "url": "https://nypost.com/music/feed/",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "ok",
-   "stories": 6
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "punk rock and UFOs": {
