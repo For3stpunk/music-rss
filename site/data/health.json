@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:48:24+00:00",
+ "updated": "2026-12-25T18:51:12+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -1073,8 +1073,8 @@
   },
   "NYS Music": {
    "url": "https://nysmusic.com/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Sound of Boston": {
    "url": "https://soundofboston.com/feed/",
@@ -1323,7 +1323,7 @@
   },
   "Trillmatic": {
    "url": "https://www.trillmatic.com/feed/",
-   "status": "no stories",
+   "status": "URLError",
    "stories": 0
   },
   "CentralSauce": {
@@ -1533,7 +1533,7 @@
   },
   "Rhyme Hip Hop": {
    "url": "https://rhymehiphop.com/feed/",
-   "status": "no stories",
+   "status": "URLError",
    "stories": 0
   },
   "The Fresh Committee": {
@@ -1588,7 +1588,7 @@
   },
   "The DJ Revolution": {
    "url": "https://www.thedjrevolution.com/feed/",
-   "status": "HTTPError 502",
+   "status": "URLError",
    "stories": 0
   },
   "EDM Bangers": {
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -2573,7 +2573,7 @@
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
-   "status": "HTTPError 521",
+   "status": "HTTPError 526",
    "stories": 0
   },
   "Wired Head News": {
@@ -2588,7 +2588,7 @@
   },
   "The Rock Source": {
    "url": "https://rocksourcemagazine.com/feed/",
-   "status": "no stories",
+   "status": "URLError",
    "stories": 0
   },
   "Still in Rock": {
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 429",
+   "stories": 0
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3203,8 +3203,8 @@
   },
   "Different Drumz Blog": {
    "url": "https://www.differentdrumz.co.uk/feed/",
-   "status": "ok",
-   "stories": 16
+   "status": "TimeoutError",
+   "stories": 0
   },
   "breaksblog.biz": {
    "url": "http://www.breaksblog.biz/feed/",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -3903,7 +3903,7 @@
   },
   "SongRegistration": {
    "url": "https://songregistration.com/blog/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Songwriters on Process": {
@@ -4058,8 +4058,8 @@
   },
   "Pats Music Blog": {
    "url": "https://www.patsmusic.com.au/blog/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Acoustic Shoppe Blog": {
    "url": "https://theacousticshoppe.com/a/blog/feed?limit=10",
@@ -4663,8 +4663,8 @@
   },
   "Kpoply": {
    "url": "https://kpoply.com/feed",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "K-Culture with Jae-Ha Kim": {
    "url": "https://jaehakim.substack.com/feed",
@@ -4693,8 +4693,8 @@
   },
   "HELLOKPOP": {
    "url": "https://www.hellokpop.com/category/kpop/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Big B Radio": {
    "url": "https://bigbradio.net/feed",
