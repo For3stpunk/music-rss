@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 8 recent stories across the music media directory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 18:57:10 +0000</lastBuildDate>
+<description>Newsletters from 4 recent stories across the music media directory.</description>
+<lastBuildDate>Fri, 25 Dec 2026 01:27:47 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): Forecast: What’s Coming in 2027</title>
 <link>https://www.honest-broker.com/p/forecast-whats-coming-in-2027</link>
@@ -41,42 +41,6 @@
 <category>Music newsletter</category>
 <description>The best longform writing of the year</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/855b66bb-35bb-49fe-ad9c-b99b34e669f4_1650x1092.png"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): First Floor #341 – It’s That Time...</title>
-<link>https://firstfloor.substack.com/p/first-floor-341-its-that-time</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/first-floor-341-its-that-time</guid>
-<pubDate>Thu, 17 Dec 2026 11:38:51 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Parting shots for 2026, plus one last round-up of the latest news and a fresh bundle of recommended new releases.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/7ea39e5a-5bb6-47b9-be22-2062613d2c99_1456x1048.png"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): o.ä – kong</title>
-<link>https://firstfloor.substack.com/p/oa-kong</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/oa-kong</guid>
-<pubDate>Thu, 17 Dec 2026 11:16:43 +0000</pubDate>
-<category>Music newsletter</category>
-<description>danks</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!x64Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62bacd19-a2bc-435b-9ab6-9cdf03f6b3b2_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Mr. G – Beanamcbean</title>
-<link>https://firstfloor.substack.com/p/mr-g-beanamcbean</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/mr-g-beanamcbean</guid>
-<pubDate>Thu, 17 Dec 2026 10:51:45 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Phoenix G</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!bB6h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55aeb6ee-679a-4ffe-ad17-f674e9349df3_1456x1048.jpeg"/>
-</item>
-<item>
-<title>First Floor (Shawn Reynaldo): Hybrid Man – Praying Mantis</title>
-<link>https://firstfloor.substack.com/p/hybrid-man-praying-mantis</link>
-<guid isPermaLink="true">https://firstfloor.substack.com/p/hybrid-man-praying-mantis</guid>
-<pubDate>Thu, 17 Dec 2026 10:22:09 +0000</pubDate>
-<category>Music newsletter</category>
-<description>Butter Sessions</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!KxLF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2538f30-0a94-4800-9ef0-bb81099282eb_1456x1048.jpeg"/>
 </item>
 </channel>
 </rss>
