@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:18:37+00:00",
+ "updated": "2026-12-26T17:46:06+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -218,7 +218,7 @@
   },
   "Noiseporn": {
    "url": "http://noiseprn.com/feed/",
-   "status": "no stories",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "EDM.com": {
@@ -1034,7 +1034,7 @@
   "Los Angeles Times – Music": {
    "url": "https://www.latimes.com/entertainment-arts/music.rss",
    "status": "ok",
-   "stories": 16
+   "stories": 17
   },
   "Ear To The Ground Music": {
    "url": "https://www.eartothegroundmusic.co/feed/",
@@ -1048,8 +1048,8 @@
   },
   "Alt Citizen": {
    "url": "http://altcitizen.com/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Powerpopaholic": {
    "url": "https://feeds.feedburner.com/Powerpopaholic",
@@ -1308,8 +1308,8 @@
   },
   "Grown Up Rap": {
    "url": "https://grownuprap.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Underground Underdogs": {
    "url": "https://undergroundunderdogs.com/feed/",
@@ -1393,8 +1393,8 @@
   },
   "Urban Vault UK": {
    "url": "https://urbanvault.co.uk/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "SA Hip Hop ZA": {
    "url": "https://sahiphopza.com/feed/",
@@ -1428,8 +1428,8 @@
   },
   "FUXWITHIT": {
    "url": "https://fuxwithit.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Run The Trap": {
    "url": "https://feeds.feedburner.com/runthetrap",
@@ -1573,8 +1573,8 @@
   },
   "EDM Maniac": {
    "url": "https://edmmaniac.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "EDM Joy": {
    "url": "https://edmjoy.com/feed/",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "HTTPError 429",
+   "status": "not a feed",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -1738,8 +1738,8 @@
   },
   "youBEAT": {
    "url": "https://www.youbeat.it/en/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Waveform Transmitter": {
    "url": "https://thewaveformtransmitter.com/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1988,8 +1988,8 @@
   },
   "Metal Storm": {
    "url": "https://metalstorm.net/rss/news.xml",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Infrared Magazine": {
    "url": "https://infraredmag.com/feed/",
@@ -2019,7 +2019,7 @@
   "MetalTalk": {
    "url": "https://www.metaltalk.net/feed",
    "status": "ok",
-   "stories": 10
+   "stories": 25
   },
   "NextMosh": {
    "url": "https://nextmosh.com/feed/",
@@ -2363,8 +2363,8 @@
   },
   "The WholeNote": {
    "url": "https://www.thewholenote.com/index.php/newsroom/blog?format=feed&type=rss",
-   "status": "HTTPError 500",
-   "stories": 0
+   "status": "ok",
+   "stories": 14
   },
   "Classical KDFC": {
    "url": "https://www.kdfc.com/culture/blog/feed",
@@ -2513,8 +2513,8 @@
   },
   "Power of Prog": {
    "url": "https://powerofprog.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Prog Sphere": {
    "url": "https://www.prog-sphere.com/feed/",
@@ -2958,8 +2958,8 @@
   },
   "Roots Music Canada": {
    "url": "https://www.rootsmusic.ca/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "Dominionated": {
    "url": "https://dominionated.ca/feed/",
@@ -3203,8 +3203,8 @@
   },
   "Different Drumz Blog": {
    "url": "https://www.differentdrumz.co.uk/feed/",
-   "status": "ok",
-   "stories": 16
+   "status": "TimeoutError",
+   "stories": 0
   },
   "breaksblog.biz": {
    "url": "http://www.breaksblog.biz/feed/",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -3843,8 +3843,8 @@
   },
   "Cari Cole": {
    "url": "https://caricole.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Shelly Peiken": {
    "url": "https://www.shellypeiken.com/blog?format=RSS",
@@ -3853,8 +3853,8 @@
   },
   "Tony Conniff": {
    "url": "https://tonyconniff.com/blog/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Nashville Christian Songwriters": {
    "url": "https://www.nashvillechristiansongwriters.com/feed/",
@@ -3898,8 +3898,8 @@
   },
   "UK Songwriting Contest": {
    "url": "https://www.songwritingcontest.co.uk/1/feed",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "SongRegistration": {
    "url": "https://songregistration.com/blog/feed/",
@@ -4663,8 +4663,8 @@
   },
   "Kpoply": {
    "url": "https://kpoply.com/feed",
-   "status": "ok",
-   "stories": 25
+   "status": "URLError",
+   "stories": 0
   },
   "K-Culture with Jae-Ha Kim": {
    "url": "https://jaehakim.substack.com/feed",
@@ -4763,8 +4763,8 @@
   },
   "Pa La Cultura": {
    "url": "https://plcultura.com/category/musichistory/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Music Review World": {
    "url": "https://musicreviewworld.com/music/latin-music/feed/",
@@ -4938,8 +4938,8 @@
   },
   "The Country Blues": {
    "url": "https://www.thecountryblues.com/feed",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Rock News Blog": {
    "url": "https://www.rocknews.co.uk/blog/tag/blues/feed/",
@@ -4988,8 +4988,8 @@
   },
   "Beautiful Song Of The Week": {
    "url": "https://www.beautifulsongoftheweek.com/tag/folk/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Darren's Music Blog": {
    "url": "https://darrensmusicblog.com/category/folk-music/feed/",
@@ -5068,8 +5068,8 @@
   },
   "The Reviews Are In": {
    "url": "https://thereviewsarein.com/tag/folk/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "For The Love Of Bands": {
    "url": "https://fortheloveofbands.com/feed/",
