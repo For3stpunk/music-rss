@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:38:03+00:00",
+ "updated": "2026-12-27T19:53:25+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -218,7 +218,7 @@
   },
   "Noiseporn": {
    "url": "http://noiseprn.com/feed/",
-   "status": "no stories",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "EDM.com": {
@@ -818,7 +818,7 @@
   },
   "IndieTapes": {
    "url": "https://indie-tapes.com/rss",
-   "status": "HTTPError 429",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Kid with a Vinyl": {
@@ -1048,8 +1048,8 @@
   },
   "Alt Citizen": {
    "url": "http://altcitizen.com/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Powerpopaholic": {
    "url": "https://feeds.feedburner.com/Powerpopaholic",
@@ -1293,8 +1293,8 @@
   },
   "IndieHipHop.com": {
    "url": "https://indiehiphop.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Word Is Bond": {
    "url": "https://www.thewordisbond.com/feed/",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1998,8 +1998,8 @@
   },
   "Piercing Metal": {
    "url": "https://www.piercingmetal.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
@@ -2513,8 +2513,8 @@
   },
   "Power of Prog": {
    "url": "https://powerofprog.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Prog Sphere": {
    "url": "https://www.prog-sphere.com/feed/",
@@ -2583,8 +2583,8 @@
   },
   "MelodicRock.com": {
    "url": "https://melodicrock.com/rss.xml",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Rock Source": {
    "url": "https://rocksourcemagazine.com/feed/",
@@ -3113,8 +3113,8 @@
   },
   "The Groove Cartel": {
    "url": "https://thegroovecartel.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "The Sound Clique": {
    "url": "https://thesoundclique.com/feed/",
@@ -3203,8 +3203,8 @@
   },
   "Different Drumz Blog": {
    "url": "https://www.differentdrumz.co.uk/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 16
   },
   "breaksblog.biz": {
    "url": "http://www.breaksblog.biz/feed/",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -4663,8 +4663,8 @@
   },
   "Kpoply": {
    "url": "https://kpoply.com/feed",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "K-Culture with Jae-Ha Kim": {
    "url": "https://jaehakim.substack.com/feed",
@@ -5178,7 +5178,7 @@
   },
   "PunkRockBeat": {
    "url": "https://www.punkrockbeat.com/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "punk rock and UFOs": {
