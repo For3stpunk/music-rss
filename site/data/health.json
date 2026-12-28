@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:51:59+00:00",
+ "updated": "2026-12-28T22:42:16+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -48,8 +48,8 @@
   },
   "BrooklynVegan": {
    "url": "https://www.brooklynvegan.com/feed/",
-   "status": "ok",
-   "stories": 15
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Line of Best Fit": {
    "url": "https://feeds.feedburner.com/thelineofbestfit",
@@ -1738,8 +1738,8 @@
   },
   "youBEAT": {
    "url": "https://www.youbeat.it/en/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Waveform Transmitter": {
    "url": "https://thewaveformtransmitter.com/feed/",
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1998,8 +1998,8 @@
   },
   "Piercing Metal": {
    "url": "https://www.piercingmetal.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
@@ -2418,8 +2418,8 @@
   },
   "Get Ready to ROCK!": {
    "url": "https://getreadytorock.me.uk/blog/feed",
-   "status": "ok",
-   "stories": 5
+   "status": "TimeoutError",
+   "stories": 0
   },
   "DMME.net": {
    "url": "https://dmme.net/feed/",
@@ -3933,7 +3933,7 @@
   },
   "Epic Song Writing": {
    "url": "https://epicsongwriting.com/feed/",
-   "status": "HTTPError 403",
+   "status": "URLError",
    "stories": 0
   },
   "Digital DJ Tips": {
@@ -4483,12 +4483,12 @@
   },
   "Grayspark Academy": {
    "url": "https://academy.gray-spark.com/blog/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 522",
+   "stories": 0
   },
   "Waves Blog": {
    "url": "https://www.waves.com/blog?rss=magazine",
-   "status": "TimeoutError",
+   "status": "not a feed",
    "stories": 0
   },
   "AES Blog": {
