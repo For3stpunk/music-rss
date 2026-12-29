@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:25:00+00:00",
+ "updated": "2026-12-29T23:47:46+00:00",
  "feeds": {
   "NME": {
    "url": "https://www.nme.com/feed",
@@ -24,7 +24,7 @@
   "Alternative Press": {
    "url": "https://www.altpress.com/feed/",
    "status": "ok",
-   "stories": 9
+   "stories": 25
   },
   "uDiscover Music": {
    "url": "https://www.udiscovermusic.com/feed/",
@@ -48,8 +48,8 @@
   },
   "BrooklynVegan": {
    "url": "https://www.brooklynvegan.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "The Line of Best Fit": {
    "url": "https://feeds.feedburner.com/thelineofbestfit",
@@ -1618,7 +1618,7 @@
   },
   "Hardstyle Mag": {
    "url": "https://hardstylemag.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "Feel My Bicep": {
@@ -1848,8 +1848,8 @@
   },
   "Metal Blade Records": {
    "url": "https://www.metalblade.com/us/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Louder (Classic Rock, Metal Hammer, Prog)": {
    "url": "https://www.loudersound.com/feeds.xml",
@@ -1998,8 +1998,8 @@
   },
   "Piercing Metal": {
    "url": "https://www.piercingmetal.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "Noob Heavy": {
    "url": "https://noobheavy.com/feed/",
@@ -2253,8 +2253,8 @@
   },
   "La Scena Musicale": {
    "url": "https://myscena.org/classical-music/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "On An Overgrown Path": {
    "url": "https://www.overgrownpath.com/feeds/posts/default",
@@ -2569,7 +2569,7 @@
   "antiMusic": {
    "url": "https://feeds.feedburner.com/antiMusicNews",
    "status": "ok",
-   "stories": 25
+   "stories": 17
   },
   "Rock Informer": {
    "url": "https://rockinformer.com/feed/",
@@ -3013,8 +3013,8 @@
   },
   "Nashville Scene – Music": {
    "url": "https://www.nashvillescene.com/search/?f=rss&t=article&c=music&l=50&s=start_time&sd=desc",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "That Nashville Sound": {
    "url": "https://feeds.feedburner.com/ThatNashvilleSound",
@@ -3378,7 +3378,7 @@
   },
   "Synthbeat": {
    "url": "https://www.synthbeat.com/category/ambient-music/feed/",
-   "status": "not a feed",
+   "status": "URLError",
    "stories": 0
   },
   "Ambient Light Blog": {
@@ -4483,8 +4483,8 @@
   },
   "Grayspark Academy": {
    "url": "https://academy.gray-spark.com/blog/feed/",
-   "status": "HTTPError 522",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Waves Blog": {
    "url": "https://www.waves.com/blog?rss=magazine",
@@ -4768,7 +4768,7 @@
   },
   "Music Review World": {
    "url": "https://musicreviewworld.com/music/latin-music/feed/",
-   "status": "TimeoutError",
+   "status": "not a feed",
    "stories": 0
   },
   "LatinHeat": {
@@ -5498,8 +5498,8 @@
   },
   "The NATIVE": {
    "url": "https://thenativemag.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Texx and the City": {
    "url": "https://texxandthecity.com/feed/",
