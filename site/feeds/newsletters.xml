@@ -4,8 +4,8 @@
 <title>B-Side Music RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 5 recent stories across the music media directory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 06:49:29 +0000</lastBuildDate>
+<description>Newsletters from 4 recent stories across the music media directory.</description>
+<lastBuildDate>Wed, 30 Dec 2026 17:09:36 +0000</lastBuildDate>
 <item>
 <title>The Honest Broker (Ted Gioia): How I Fought the YouTube Algorithm (and Won)</title>
 <link>https://www.honest-broker.com/p/how-i-fought-the-youtube-algorithm</link>
@@ -40,15 +40,6 @@
 <category>Music newsletter</category>
 <description>Brutally honest predictions for the next year (and an announcement about my own future)</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!hW6c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd406c6f1-bc72-4010-8040-beb10068bf36_780x735.jpeg"/>
-</item>
-<item>
-<title>The New Cue: The New Cue #653 December 21: Songs of 2026 part 3, as chosen by Tim Burgess, Breakfast Records, Dorian Lynskey, PJ Smith, Hex Girlfriend, Daniel Dylan Wray, John Mulvey, Paul Stokes</title>
-<link>https://thenewcue.substack.com/p/the-new-cue-653-december-21-songs</link>
-<guid isPermaLink="true">https://thenewcue.substack.com/p/the-new-cue-653-december-21-songs</guid>
-<pubDate>Mon, 21 Dec 2026 10:59:11 +0000</pubDate>
-<category>Music newsletter</category>
-<description>“She showed me the pair of pants she’d recently knitted...”</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!NNw3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F227d02d9-6855-4059-bfc9-e96f80e33d25_1456x542.webp"/>
 </item>
 </channel>
 </rss>
