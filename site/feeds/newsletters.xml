@@ -5,7 +5,16 @@
 <link>https://For3stpunk.github.io/music-rss</link>
 <atom:link href="https://For3stpunk.github.io/music-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
 <description>Newsletters from 4 recent stories across the music media directory.</description>
-<lastBuildDate>Thu, 31 Dec 2026 23:44:13 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:14:43 +0000</lastBuildDate>
+<item>
+<title>I Think We&#x27;re Alone Now (Tegan and Sara): HAPPY NEW YEAR!</title>
+<link>https://teganandsara.substack.com/p/happy-new-year</link>
+<guid isPermaLink="true">https://teganandsara.substack.com/p/happy-new-year</guid>
+<pubDate>Thu, 31 Dec 2026 14:06:21 +0000</pubDate>
+<category>Music newsletter</category>
+<description>It’s not goodbye, it’s just see you later.</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!r9zV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F408a6273-8f83-4e41-b319-d3461bf9b2f3_3024x4032.heic"/>
+</item>
 <item>
 <title>The Honest Broker (Ted Gioia): The 15 Most Popular Articles on ‘The Honest Broker’ in 2026</title>
 <link>https://www.honest-broker.com/p/the-15-most-popular-articles-on-the</link>
@@ -31,15 +40,6 @@
 <pubDate>Thu, 24 Dec 2026 16:48:11 +0000</pubDate>
 <category>Music newsletter</category>
 <description>SANTA STOPS BY THE STUDIO!</description>
-</item>
-<item>
-<title>I Think We&#x27;re Alone Now (Tegan and Sara): OUTRAGE!</title>
-<link>https://teganandsara.substack.com/p/outrage</link>
-<guid isPermaLink="true">https://teganandsara.substack.com/p/outrage</guid>
-<pubDate>Tue, 22 Dec 2026 16:57:42 +0000</pubDate>
-<category>Music newsletter</category>
-<description>The time a simple synth part broke a few thousand hearts.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!BOjc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7df66cf2-8a7b-42c5-a21c-ea69170731b1_640x480.jpeg"/>
 </item>
 </channel>
 </rss>
